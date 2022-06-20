@@ -34,7 +34,7 @@
 ## 2. Install & Setup Agent
 1. Register an agent in **Hydra Lab Center**.
 
-![image](https://user-images.githubusercontent.com/26757995/174565609-921e2ff2-756d-4cf0-b7df-beec69821a33.png)
+![image](https://user-images.githubusercontent.com/26757995/174573510-205ba43a-bacd-4f33-91bb-db8019c90eb8.png)
 
 2. Create a new **folder** in you PC.
 3. Package network_agent as **network_agent-1.0.0.jar** and copy the file to the **folder**. 
@@ -45,8 +45,7 @@
 5. Modify AgentInstaller.xml 
    - Replace ${???} with correct value.
 
-![image](https://user-images.githubusercontent.com/26757995/174571689-599d5343-2591-43c2-a830-c02957ab288b.png)
-
+![image](https://user-images.githubusercontent.com/26757995/174573634-63868e2c-690e-4435-997b-ae2c0b88c558.png)
 
 6. Open cmd/powershell, execute command : **.\AgentInstaller.exe install**
 
