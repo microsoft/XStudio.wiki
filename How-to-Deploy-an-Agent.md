@@ -1,4 +1,3 @@
-[[_TOC_]]
 
 # Windows
 ## 1. Set Up PC Environment 
