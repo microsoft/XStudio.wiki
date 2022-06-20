@@ -1,0 +1,67 @@
+[[_TOC_]]
+
+# Windows
+## 1. Set Up PC Environment 
+
+1. Install Java sdk [link](https://www.oracle.com/kr/java/technologies/javase-downloads.html) (at least jdk 11)
+2. Install Python 3.7+ [link](https://www.python.org/downloads/release/python-3810/)
+3. Install Android sdk [link](https://developer.android.com/studio)
+4. Install Node.js [link](https://nodejs.org/en/download/)
+5. Install Appium execute `npm install -g appium`
+6. Install [WinAppdriver 1.2.1](https://github.com/microsoft/WinAppDriver/releases)
+7. Config Environment Variables - **System variables** (take this as a reference)
+
+|Type| Variable Name| Value |
+|--|--|--|
+| Java | JAVA_HOME |C:\Program Files\Java\jdk-11.0.14|
+| Java | CLASSPATH |.;%JAVA_HOME%\lib\dt.jar;%JAVA_HOME%\lib\tools.jar;|
+| Java | Path |%JAVA_HOME%\bin|
+| Java | Path |%JAVA_HOME%\jre\bin|
+| Python | Path | C:\Python38\|
+| Python | Path | C:\Python38\Scripts\|
+| Android | ANDROID_HOME | C:\Users\demo\AppData\Local\Android\Sdk |
+| Android | ANDROID_PLATFORM_TOOLS | C:\Users\demo\AppData\Local\Android\Sdk\platform-tools |
+| Android | Path | %ANDROID_HOME% |
+| Android | Path | %ANDROID_PLATFORM_TOOLS% |
+| Node | NODE_PATH | C:\Users\demo\AppData\Roaming\npm\node_modules |
+| Node | Path | C:\Users\demo\AppData\Roaming\npm |
+| Appium | APPIUM_BINARY_PATH | C:\Users\demo\AppData\Roaming\npm\node_modules\appium\build\lib\main.js |
+
+### For iOS agent, the following 2 tools need to be installed
+1. Install iTunes on Microsoft store. 
+2. Install tidevice: pip install -U "tidevice[openssl]"
+
+## 2. Install & Setup Agent
+1. Register an agent in **Hydra Lab Center**.
+
+![image](https://user-images.githubusercontent.com/26757995/174565609-921e2ff2-756d-4cf0-b7df-beec69821a33.png)
+
+2. Create a new **folder** in you PC.
+3. Package network_agent as **network_agent-1.0.0.jar** and copy the file to the **folder**. 
+4. Unzip [Agent Install.zip](https://github.com/microsoft/Hydra-Lab/files/8939299/Agent.Install.zip) to the **folder**, the folder shows like this picture.
+
+![image](https://user-images.githubusercontent.com/26757995/174571039-7f190cef-ac38-4191-9496-df921a26930f.png)
+
+5. Modify AgentInstaller.xml 
+   - Replace ${???} with correct value.
+
+![image](https://user-images.githubusercontent.com/26757995/174571689-599d5343-2591-43c2-a830-c02957ab288b.png)
+
+
+6. Open cmd/powershell, execute command : **.\AgentInstaller.exe install**
+
+![image](https://user-images.githubusercontent.com/26757995/174571940-2f17f145-a960-439c-ad42-e1f3384c8d85.png)
+
+## 3. Start/Stop Agent
+1. Open Windows Services and find a service named **Hydra Lab Agent Service**.
+
+![image](https://user-images.githubusercontent.com/26757995/174572881-223cbf12-bd52-4e6e-9090-47c6927c29f2.png)
+
+2. You can start/stop the service.
+
+![image](https://user-images.githubusercontent.com/26757995/174573003-e9d7c81d-3ae2-4da7-a5f5-aa5ccb3280ec.png)
+
+3. if start success, the agent will show in HydraLab.
+
+![image](https://user-images.githubusercontent.com/26757995/174573180-272422c9-1323-451e-96c0-5a3136daf0ce.png)
+
