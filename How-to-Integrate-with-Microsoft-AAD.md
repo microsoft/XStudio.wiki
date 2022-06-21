@@ -3,16 +3,7 @@
 2. Redirect to the original page before authentication 
 
 # Login Flow
-::: mermaid
- graph LR;
-A[Request to Hydra Labin Browser] --> B[Interceptor Verify]
-B --> C[Generate Microsoft Login URL]
-C --> D[Redirect to the Login URL in Browser] 
-E[Login to Microsoft] --> F[Request to the API in Hydra Lab]
-D --> E
-F --> G[Get Accesskey and User Info]
-G --> H[Save Session and Redirect to Original]
-:::
+![image](https://user-images.githubusercontent.com/26757995/174706968-738f91f3-68d5-4836-aec0-7114b0b935d9.png)
 
 # Develop Steps
 
@@ -22,7 +13,7 @@ G --> H[Save Session and Redirect to Original]
 3. Config permission in _API permissions_, the permission **Microsoft Graph--User.Read** is needed
 
 ## Step2: Add interceptor in Hydra Lab
-1. Take [this file](https://dlwteam.visualstudio.com/Next/_git/DeviceNetwork?path=/network_center/src/main/java/com/microsoft/devices/network/center/interceptor/BaseInterceptor.java&version=GBmain) as a reference
+1. Take **_com.microsoft.devices.network.center.interceptor.BaseInterceptor.java_** as a reference
 2. Add the **redirect url** in Step1 to accessing whitelist
 3. Verify user info by checking the request **session**
 4. Return response that redirect to Microsoft login page directly if access unauthorized(https://login.microsoftonline.com/{tenant}/oauth2/v2.0/authorize?client_id={clientId}&response_type=code&redirect_uri={redirectUri}&response_mode=query&scope=https://graph.microsoft.com/User.Read&state={state})
@@ -38,7 +29,7 @@ G --> H[Save Session and Redirect to Original]
    - state: The value inputted in **Step2**
 
 ## Step4: Add Auth API in Hydra Lab
-1. Take [this file](https://dlwteam.visualstudio.com/Next/_git/DeviceNetwork?path=/network_center/src/main/java/com/microsoft/devices/network/center/controller/AuthController.java&version=GBmain) as a reference, param **code** is needed
+1. Take **_com.microsoft.devices.network.center.controller.AuthController.java_** as a reference, param **code** is needed
 2. Request accesskey by invoke API https://login.microsoftonline.com/common/oauth2/v2.0/token, the parameters are 
    - client_id: Application - Overview - Application (client) ID
    - code: **code**
