@@ -1,7 +1,73 @@
-Welcome to the Hydra-Lab wiki!
-# Introduction 
+# Introduction
 
-# Capability
+Welcome to Hydra-Lab Wiki.
+
+## Getting Started(For Developer)
+
+### 1.Set up environment
+
+1. Install Java sdk [link](https://www.oracle.com/kr/java/technologies/javase-downloads.html) (at least jdk 11)
+2. Install Python 3.7+ [link](https://www.python.org/downloads/release/python-3810/)
+3. Install Android sdk [link](https://developer.android.com/studio)
+4. Install Node.js [link](https://nodejs.org/en/download/)
+5. Install Appium execute `npm install -g appium`
+6. Install [WinAppdriver 1.2.1](https://github.com/microsoft/WinAppDriver/releases)
+7. Config Environment Variables - **System variables** (take this as a reference)
+
+|Type| Variable Name| Value |
+|--|--|--|
+| Java | JAVA_HOME |C:\Program Files\Java\jdk-11.0.14|
+| Java | CLASSPATH |.;%JAVA_HOME%\lib\dt.jar;%JAVA_HOME%\lib\tools.jar;|
+| Java | Path |%JAVA_HOME%\bin|
+| Java | Path |%JAVA_HOME%\jre\bin|
+| Python | Path | C:\Python38\|
+| Python | Path | C:\Python38\Scripts\|
+| Android | ANDROID_HOME | C:\Users\demo\AppData\Local\Android\Sdk |
+| Android | ANDROID_PLATFORM_TOOLS | C:\Users\demo\AppData\Local\Android\Sdk\platform-tools |
+| Android | Path | %ANDROID_HOME% |
+| Android | Path | %ANDROID_PLATFORM_TOOLS% |
+| Node | NODE_PATH | C:\Users\demo\AppData\Roaming\npm\node_modules |
+| Node | Path | C:\Users\demo\AppData\Roaming\npm |
+| Appium | APPIUM_BINARY_PATH | C:\Users\demo\AppData\Roaming\npm\node_modules\appium\build\lib\main.js |
+
+### 2.Clone repo and open it with your IDE
+
+### 3.Build font-end project
+
+Go to react_network_center_portal folder, & run:
+
+```bash
+npm install
+npm run pub
+```
+
+### 4.Config Hydra Lab Center
+
+Add a .env file in network_center/src/main/resources.If you want to enable OAuth2, please set up an AAD Client in Azure and modify ${the spring.security.oauth2.enabled} in application.yml to true value.
+
+```text
+BLOB_CONNECTION_STR=${Azure Blob Connection String}
+DEFAULT_USER=defaultUser@1234.com
+MICROSOFT_PROVIDER_CLIENT_ID=${Microsoft AAD Client ID}
+MICROSOFT_PROVIDER_AUTHENTICATION_SECRET=${Microsoft AAD Client Secret}
+```
+
+### 5.Config Hydra Lab Agent
+
+Register a agent in Hydra Lab Center and then add a .env file in network_agent/src/main/resources.
+
+![image](https://user-images.githubusercontent.com/26757995/174573510-205ba43a-bacd-4f33-91bb-db8019c90eb8.png)
+
+![image](https://user-images.githubusercontent.com/26757995/174573634-63868e2c-690e-4435-997b-ae2c0b88c558.png)
+
+```text
+BLOB_CONNECTION_STR=${Azure Blob Connection String}
+AGENT_SECRET=${Generated in Hydra Lab Center}
+AGENT_ID=${Generated in Hydra Lab Center}
+AGENT_TYPE=${1:Run test in Android, 2:Run test in Winwows+Android, 3:Run test in iOS}
+```
+
+## Capability
 
 |Name| Android | IOS |
 |--|--|--|
