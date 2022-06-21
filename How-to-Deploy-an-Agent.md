@@ -10,7 +10,7 @@
 6. Install [WinAppdriver 1.2.1](https://github.com/microsoft/WinAppDriver/releases)
 7. Config Environment Variables - **System variables** (take this as a reference)
 
-|Type| Variable Name| Value |
+|Type| Variable Name| Example Value |
 |--|--|--|
 | Java | JAVA_HOME |C:\Program Files\Java\jdk-11.0.14|
 | Java | CLASSPATH |.;%JAVA_HOME%\lib\dt.jar;%JAVA_HOME%\lib\tools.jar;|
@@ -23,7 +23,7 @@
 | Android | Path | %ANDROID_HOME% |
 | Android | Path | %ANDROID_PLATFORM_TOOLS% |
 | Node | NODE_PATH | C:\Users\demo\AppData\Roaming\npm\node_modules |
-| Node | Path | C:\Users\demo\AppData\Roaming\npm |
+| Node | Path | C:\Users\demo\AppData\Roaming\npm;C:\Program Files\nodejs |
 | Appium | APPIUM_BINARY_PATH | C:\Users\demo\AppData\Roaming\npm\node_modules\appium\build\lib\main.js |
 
 ### For iOS agent, the following 2 tools need to be installed
