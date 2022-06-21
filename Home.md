@@ -31,8 +31,10 @@ Welcome to Hydra-Lab Wiki.
 | Appium | APPIUM_BINARY_PATH | C:\Users\demo\AppData\Roaming\npm\node_modules\appium\build\lib\main.js |
 
 ### 2. Add a Storage in Azure
-https://portal.azure.com/#create/Microsoft.StorageAccount-ARM
-Create 4 containers: pkgstore, images, testsuitestore, testresults and change access level of them to **Container (anonymous read access for containers and blobs)**.
+
+1. Create Create a storage account https://portal.azure.com/#create/Microsoft.StorageAccount-ARM
+2. Create 4 containers: pkgstore, images, testsuitestore, testresults 
+3. Change access level of them to **Container (anonymous read access for containers and blobs)**.
 
 ### 3.Build font-end project
 
