@@ -32,7 +32,7 @@ Welcome to Hydra-Lab Wiki.
 
 ### 2. Add a Storage in Azure
 
-1. Create Create a storage account https://portal.azure.com/#create/Microsoft.StorageAccount-ARM
+1. Create a storage account https://portal.azure.com/#create/Microsoft.StorageAccount-ARM
 2. Create 4 containers: pkgstore, images, testsuitestore, testresults 
 3. Change access level of them to **Container (anonymous read access for containers and blobs)**.
 
