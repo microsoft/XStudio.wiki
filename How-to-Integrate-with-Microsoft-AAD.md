@@ -1,4 +1,4 @@
-# Scenario 1: Login account in the browser
+# Scenario: Login account in the browser
 1. Add Microsoft authentication before accessing to Hydra Lab Pages from browser 
 2. Redirect to the original page before authentication 
 
