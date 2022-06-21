@@ -60,16 +60,16 @@ MICROSOFT_PROVIDER_AUTHENTICATION_SECRET=${Microsoft AAD Client Secret}
 
 Register a agent in Hydra Lab Center and then add a .env file in network_agent/src/main/resources.
 
-![image](https://user-images.githubusercontent.com/26757995/174573510-205ba43a-bacd-4f33-91bb-db8019c90eb8.png)
-
-![image](https://user-images.githubusercontent.com/26757995/174573634-63868e2c-690e-4435-997b-ae2c0b88c558.png)
-
 ```text
 BLOB_CONNECTION_STR=${Azure Blob Connection String}
 AGENT_SECRET=${Generated in Hydra Lab Center}
 AGENT_ID=${Generated in Hydra Lab Center}
 AGENT_TYPE=${1:Run test in Android, 2:Run test in Winwows+Android, 3:Run test in iOS}
 ```
+
+![image](https://user-images.githubusercontent.com/26757995/174573510-205ba43a-bacd-4f33-91bb-db8019c90eb8.png)
+
+![image](https://user-images.githubusercontent.com/26757995/174573634-63868e2c-690e-4435-997b-ae2c0b88c558.png)
 
 ## Capability
 
