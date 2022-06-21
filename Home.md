@@ -43,7 +43,7 @@ npm run pub
 
 ### 4.Config Hydra Lab Center
 
-Add a .env file in network_center/src/main/resources.If you want to enable OAuth2, please set up an AAD Client in Azure and modify ${the spring.security.oauth2.enabled} in application.yml to true value.
+Add a .env file in network_center/src/main/resources. If you want to enable OAuth2, please set up an AAD Client in [Azure](https://portal.azure.com/#view/Microsoft_AAD_RegisteredApps/ApplicationsListBlade) and modify ${the spring.security.oauth2.enabled} in application.yml to true value. [more](./How-to-Integrate-with-Microsoft-AAD.md)
 
 ```text
 BLOB_CONNECTION_STR=${Azure Blob Connection String}
