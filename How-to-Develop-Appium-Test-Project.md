@@ -3,7 +3,7 @@
 2. Put .jar into lib folder and update build.gradle.
 3. implementation 'io.appium:java-client:8.0.0'
 
-### PS. The parameters in SDK are ThreadLocal, you need get them in main Thread.
+#### PS. The parameters in SDK are ThreadLocal, you need get them in main Thread.
 
 ## Develop
 ### Test Case for Android App
