@@ -30,7 +30,8 @@ Welcome to Hydra-Lab Wiki.
 | Node | Path | C:\Users\demo\AppData\Roaming\npm |
 | Appium | APPIUM_BINARY_PATH | C:\Users\demo\AppData\Roaming\npm\node_modules\appium\build\lib\main.js |
 
-### 2.Clone repo and open it with your IDE
+### 2. Add a Storage in [Azure](https://portal.azure.com/#create/Microsoft.StorageAccount-ARM)
+Create 4 containers: pkgstore, images, testsuitestore, testresults and change access level of them to **Container (anonymous read access for containers and blobs)**.
 
 ### 3.Build font-end project
 
