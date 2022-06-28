@@ -20,8 +20,8 @@ Welcome to Hydra-Lab Wiki.
 | Java | CLASSPATH |.;%JAVA_HOME%\lib\dt.jar;%JAVA_HOME%\lib\tools.jar;|
 | Java | Path |%JAVA_HOME%\bin|
 | Java | Path |%JAVA_HOME%\jre\bin|
-| Python | Path | C:\Python38\|
-| Python | Path | C:\Python38\Scripts\|
+| Python | Path | C:\Python38|
+| Python | Path | C:\Python38\Scripts|
 | Android | ANDROID_HOME | C:\Users\demo\AppData\Local\Android\Sdk |
 | Android | ANDROID_PLATFORM_TOOLS | C:\Users\demo\AppData\Local\Android\Sdk\platform-tools |
 | Android | Path | %ANDROID_HOME% |
