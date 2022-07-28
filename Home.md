@@ -12,7 +12,8 @@ Welcome to Hydra-Lab Wiki.
 4. Install Node.js [link](https://nodejs.org/en/download/)
 5. Install Appium execute `npm install -g appium`
 6. Install [WinAppdriver 1.2.1](https://github.com/microsoft/WinAppDriver/releases)
-7. Config Environment Variables - **System variables** (take this as a reference)
+7. Install FFmpeg: Download ffmpeg-release-essentials.7z from [link](https://www.gyan.dev/ffmpeg/builds/), unzip and add bin folder into PATH
+8. Config Environment Variables - **System variables** (take this as a reference)
 
 |Type| Variable Name| Example Value |
 |--|--|--|
@@ -29,6 +30,7 @@ Welcome to Hydra-Lab Wiki.
 | Node | NODE_PATH | C:\Users\demo\AppData\Roaming\npm\node_modules |
 | Node | Path | C:\Users\demo\AppData\Roaming\npm;C:\Program Files\nodejs |
 | Appium | APPIUM_BINARY_PATH | C:\Users\demo\AppData\Roaming\npm\node_modules\appium\build\lib\main.js |
+| FFmpeg | Path| C:\Program Files\ffmpeg-4.4.1-essentials_build\bin |
 
 ### 2. Add a Storage in Azure
 
