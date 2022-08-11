@@ -1,6 +1,22 @@
-
-# Windows
 ## 1. Set Up PC Environment 
+### Android Agent
+
+You can try the **installer-Android.ps1** script to set up a new Windows agent for Android if the PC is brand new or its environment is clean enough. 
+[installer.zip](https://github.com/microsoft/Hydra-Lab/files/9306685/installer.zip)
+
+
+### For iOS-Windows agent, the following 2 tools need to be installed
+1. Install iTunes on Microsoft store (The iOS devices need to connected to iTunes and set as a trusted device). 
+2. Install tidevice: pip3 install -U "tidevice[openssl]"
+3. We also provide a script named as **installer-iOS.ps1** for iOS-Windows agent. [installer.zip](https://github.com/microsoft/Hydra-Lab/files/9306685/installer.zip)
+
+
+### iOS-Mac agent
+1. Install: You can run the installer.sh script in this zip [Hydra -  ios Mac agent installer.zip](https://github.com/microsoft/Hydra-Lab/files/9306667/Hydra.-.ios.Mac.agent.installer.zip)
+to setup the environment.
+2. Restart: Install: You can run the restartAgent.sh script in zip of first step.
+
+### You can also set up manually.
 
 1. Install Java sdk [link](https://www.oracle.com/kr/java/technologies/javase-downloads.html) (at least jdk 11)
 2. Install Python 3.7+ [link](https://www.python.org/downloads/release/python-3810/)
@@ -11,7 +27,7 @@
 7. Install FFmpeg: Download ffmpeg-release-essentials.7z from [link](https://www.gyan.dev/ffmpeg/builds/), unzip and add bin folder into PATH
 8. Config Environment Variables - **System variables** (take this as a reference)
 
-|Type| Variable Name| Example Value |
+|Type| Variable Name| Value |
 |--|--|--|
 | Java | JAVA_HOME |C:\Program Files\Java\jdk-11.0.14|
 | Java | CLASSPATH |.;%JAVA_HOME%\lib\dt.jar;%JAVA_HOME%\lib\tools.jar;|
@@ -27,10 +43,6 @@
 | Node | Path | C:\Users\demo\AppData\Roaming\npm;C:\Program Files\nodejs |
 | Appium | APPIUM_BINARY_PATH | C:\Users\demo\AppData\Roaming\npm\node_modules\appium\build\lib\main.js |
 | FFmpeg | Path| C:\Program Files\ffmpeg-4.4.1-essentials_build\bin |
-
-### For iOS agent, the following 2 tools need to be installed
-1. Install iTunes on Microsoft store. 
-2. Install tidevice: pip install -U "tidevice[openssl]"
 
 ## 2. Install & Setup Agent
 1. Register an agent in **Hydra Lab Center**.
