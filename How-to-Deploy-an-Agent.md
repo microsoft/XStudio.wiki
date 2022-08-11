@@ -51,12 +51,22 @@ to setup the environment.
 
 2. Create a new **folder** in you PC.
 3. Package network_agent as **network_agent-1.0.0.jar** and copy the file to the **folder**. 
-4. Unzip [Agent Install.zip](https://github.com/microsoft/Hydra-Lab/files/8939299/Agent.Install.zip) to the **folder**, the folder shows like this picture.
+4. Unzip [Agent Install.zip](https://github.com/microsoft/Hydra-Lab/files/9306692/Agent.Install.zip) to the **folder**, the folder shows like this picture.
 
-![image](https://user-images.githubusercontent.com/26757995/174571039-7f190cef-ac38-4191-9496-df921a26930f.png)
+![image](https://user-images.githubusercontent.com/26757995/184077269-bf103c79-bbe4-418a-ab29-b018aa3a0457.png)
 
-5. Modify AgentInstaller.xml 
-   - Replace ${???} with correct value.
+5. Modify config/application.xml 
+   - app.registry.server (hydradevicenetwork.azurewebsites.net)
+   - app.registry.id
+   - app.registry.secret
+   - app.registry.name
+   - app.registry.agent-type (An int value to indicate the type of test devices for Testing)
+     -  1: WINDOWS PC + n * ANDROID devices
+     -  2: WINDOWS PC + 1 * ANDROID device, support running Appium Test case on Windows
+     -  3: WINDOWS/MAC PC + n * iOS devices
+   - app.blob.connection(Azure Blob connection String; used to save test packages and test results)
+   - app.blob.CDNUrl（Optional; Used to speed Azure Blob and you can watch video directly in portal）
+   - management.metrics.export.prometheus.pushgateway.enabled (Optional; If true, will send metrics to our stability monitor. When exception happens, we will receive emails.)
 
 ![image](https://user-images.githubusercontent.com/26757995/174573634-63868e2c-690e-4435-997b-ae2c0b88c558.png)
 
