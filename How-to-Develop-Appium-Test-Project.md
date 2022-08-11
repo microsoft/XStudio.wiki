@@ -1,7 +1,6 @@
 ## Import HydraLab Sdk
-1. Package appium_sdk as .jar file
-2. Put .jar into lib folder and update build.gradle.
-3. implementation 'io.appium:java-client:8.0.0'
+1. implementation 'com.microsoft.hydralab:appium-sdk:1.0.0' [link](https://search.maven.org/artifact/com.microsoft.hydralab/appium-sdk/1.0.0/jar)
+2. implementation 'io.appium:java-client:8.0.0'
 
 #### PS. The parameters in SDK are ThreadLocal, you need get them in main Thread.
 
