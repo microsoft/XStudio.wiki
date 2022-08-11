@@ -1,4 +1,4 @@
 # Introduction: What is Hydra Lab?
 
-Welcome to Hydra-Lab Wiki.
+This part will be covered by the project README.
 
