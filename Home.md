@@ -17,6 +17,10 @@ And more specifically, with the help of this cloud testing infrastructure, the d
 
 In short, any dev team can leverage this and quickly (within 1 week) set up a test automation infrastructure using a few local machines and real phones in hand and share it with other team to support the mobile (Android/iOS/Appium) testing workflow.
 
+## Technical Architecture and Core Capabilities
+
+![Tech Architecture](https://github.com/microsoft/HydraLab/blob/main/docs/images/technical_architecture.png)
+
 ## Basics
 ### RPC communication:
 
