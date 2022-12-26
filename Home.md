@@ -24,7 +24,7 @@ In short, any dev team can leverage this and quickly (within 1 week) set up a te
 ## Basics
 ### RPC communication:
 
-The center service (the center project) and agent (the agent project) communicate thru a websocket connection.
+The test center service (running in the cloud) and test agent service (running on the test agent machine) communicate thru a websocket connection.
 - In [agent project](https://github.com/microsoft/HydraLab/tree/main/agent), com.microsoft.launcher.devices.socket.AgentWebSocketClient deals with the Client side connection, data transferring and scheme parsing. com.microsoft.launcher.devices.service.AgentWebSocketClientService deals with the business logic.
 - In [center project](https://github.com/microsoft/HydraLab/tree/main/center), com.microsoft.devices.network.center.socket.CenterDeviceSocketEndpoint deal with serving the WebSocket clients, com.microsoft.devices.network.center.socket.CenterDeviceSocketEndpoint deals with session management, business logic and auth.
 
