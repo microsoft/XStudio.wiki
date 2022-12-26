@@ -1,0 +1,27 @@
+{
+  "menu": {
+    "item": "{{#levelRepeat}}  {{/levelRepeat}}* [{{{title}}}]({{{link}}})\n",
+    "category": "{{#levelRepeat}}  {{/levelRepeat}}* {{#link}}[{{{title}}}]({{{link}}}){{/link}}{{^link}}{{{title}}}{{/link}}\n{{{subitems}}}",
+    "category-1": "{{{subitems}}}\n"
+  },
+  "rules": {
+    "exclude": [
+      "Record-UI-Test-Cases-with-'Tap-to-cases'.md"
+    ],
+    "order": [
+      "Home.md",
+      "Contribute-to-Hydra-Lab.md",
+      "Deploy-a-test-agent-service.md",
+      "Trigger-a-test-task-run-in-an-existing-Hydra-Lab-test-service.md",
+      "Create-an-Appium-UI-Test-Automation-Project.md",
+      "Integrate-Hydra-Lab-test-center-with-Microsoft-AAD-authentication-service.md",
+      "Upgrade-the-test-agent-service-from-center-service.md",
+      "Release-Notes.md"
+    ]
+  },
+  "separator": "@",
+  "linkTemplate": "./%s",
+  "menuFile": "_Sidebar.md",
+  "multilang": false,
+  "menuOnly": true
+}
