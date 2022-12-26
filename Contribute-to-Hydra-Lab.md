@@ -1,3 +1,18 @@
+## Prepare your IDE
+
+We recommend using [IntelliJ IDEA](https://www.jetbrains.com/idea/) as the Java/SpringBoot project IDE, and the community edition would suffice. 
+![img.png](https://github.com/microsoft/HydraLab/blob/main/docs/images/guide_screenshot_project_structure.png)
+
+Select correto-11 JDK in project structure and click apply.  
+Add-ons including JPA Buddy and PlantUML Integration are strongly recommended.  
+
+For code design we leverage the [PlantUML](https://plantuml.com/) as UML tools. Therefore, you can install the [PlantUML Integration](https://plugins.jetbrains.com/plugin/7017-plantuml-integration) plugin to preview the design diagrams.
+For instance, you can view agent side code design in folder: [agent/doc/UML](agent/doc/UML).
+
+And for the front-end React powered Web UI, the code lives in [react](react) folder, you may take [Visual Studio Code](https://code.visualstudio.com/) as editor. Please refer to the [react/README.md](react/README.md) to understand the setup procedures.
+
+To learn how to build the code and run tests, follow the instructions in the [README](https://github.com/microsoft/HydraLab/README.md).
+
 ## Set up the dev environment
 
 1. Install Java SDK [link](https://www.oracle.com/kr/java/technologies/javase-downloads.html) (at least jdk 11)
