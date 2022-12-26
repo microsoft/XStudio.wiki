@@ -15,7 +15,7 @@ To learn how to build the code and run tests, follow the instructions in the [RE
 
 ## Set up the dev environment
 
-1. Install Java SDK [link](https://www.oracle.com/kr/java/technologies/javase-downloads.html) (at least jdk 11)
+1. Install Java SDK [link](https://www.oracle.com/kr/java/technologies/javase-downloads.html) (at least jdk 11, and skip this if you are using the IDEA provided JDK)
 2. Install Python 3.7+ [link](https://www.python.org/downloads/release/python-3810/)
 3. Install Android SDK [link](https://developer.android.com/studio)
 4. Install Node.js [link](https://nodejs.org/en/download/)
