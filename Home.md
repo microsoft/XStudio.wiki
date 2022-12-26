@@ -24,9 +24,9 @@ In short, any dev team can leverage this and quickly (within 1 week) set up a te
 ## Basics
 ### RPC communication:
 
-The network_center and network_agent communicate thru websocket connection.
-- In network_agent, com.microsoft.launcher.devices.socket.AgentWebSocketClient deals with the Client side connection, data transferring and scheme parsing. com.microsoft.launcher.devices.service.AgentWebSocketClientService deals with the business logic.
-- In network_center, com.microsoft.devices.network.center.socket.CenterDeviceSocketEndpoint deal with serving the WebSocket clients, com.microsoft.devices.network.center.socket.CenterDeviceSocketEndpoint deals with session management, business logic and auth.
+The center service (the center project) and agent (the agent project) communicate thru a websocket connection.
+- In [agent project](https://github.com/microsoft/HydraLab/tree/main/agent), com.microsoft.launcher.devices.socket.AgentWebSocketClient deals with the Client side connection, data transferring and scheme parsing. com.microsoft.launcher.devices.service.AgentWebSocketClientService deals with the business logic.
+- In [center project](https://github.com/microsoft/HydraLab/tree/main/center), com.microsoft.devices.network.center.socket.CenterDeviceSocketEndpoint deal with serving the WebSocket clients, com.microsoft.devices.network.center.socket.CenterDeviceSocketEndpoint deals with session management, business logic and auth.
 
 ## Known Security Issues
 ### Caused by the dependencies of Rechart 
