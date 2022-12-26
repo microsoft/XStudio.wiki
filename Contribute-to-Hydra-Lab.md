@@ -1,10 +1,8 @@
-## For Hydra Lab Contributers:
+## Set up the dev environment
 
-### 1.Set up environment
-
-1. Install Java sdk [link](https://www.oracle.com/kr/java/technologies/javase-downloads.html) (at least jdk 11)
+1. Install Java SDK [link](https://www.oracle.com/kr/java/technologies/javase-downloads.html) (at least jdk 11)
 2. Install Python 3.7+ [link](https://www.python.org/downloads/release/python-3810/)
-3. Install Android sdk [link](https://developer.android.com/studio)
+3. Install Android SDK [link](https://developer.android.com/studio)
 4. Install Node.js [link](https://nodejs.org/en/download/)
 5. Install Appium execute `npm install -g appium`
 6. Install [WinAppdriver 1.2.1](https://github.com/microsoft/WinAppDriver/releases)
@@ -28,22 +26,17 @@
 | Appium | APPIUM_BINARY_PATH | C:\Users\demo\AppData\Roaming\npm\node_modules\appium\build\lib\main.js |
 | FFmpeg | Path| C:\Program Files\ffmpeg-4.4.1-essentials_build\bin |
 
-### 2. Add a Storage in Azure
+## Build the font-end project
 
-1. Create a storage account https://portal.azure.com/#create/Microsoft.StorageAccount-ARM
-2. Create 4 containers: pkgstore, images, testsuitestore, testresults 
-3. Change access level of them to **Container (anonymous read access for containers and blobs)**.
-
-### 3.Build font-end project
-
-Go to react_network_center_portal folder, & run:
+Go to react folder, & run:
 
 ```bash
+cd react
 npm install
 npm run pub
 ```
 
-### 4.Config Hydra Lab Center
+## Config Hydra Lab Center
 
 Add an application.yml file in Hydra-Lab root folder. If you want to enable OAuth2, please set up an AAD Client in [Azure](https://portal.azure.com/#view/Microsoft_AAD_RegisteredApps/ApplicationsListBlade) and modify ${the spring.security.oauth2.enabled} in application.yml to true value. [more](./How-to-Integrate-with-Microsoft-AAD)
 
@@ -83,10 +76,6 @@ app:
     name: {YOUR_AGENT_NAME}
     # Agent Type {1 : 1*WINDOWS + n*ANDROIDS , 2 : 1*WINDOWS+1*ANDROID , 3 : iOS}
     agent-type: {YOUR_AGENT_TYPE_INDEX}
-  # config Azure Blob
-  blob:
-    connection: {YOUR_AZURE_BLOB_CONNECTION_STRING}
-    CDNUrl: {YOUR_AZURE_BLOB_CDN_URL_HOSTNAME}
 ```
 
 ![image](https://user-images.githubusercontent.com/26757995/174573510-205ba43a-bacd-4f33-91bb-db8019c90eb8.png)
