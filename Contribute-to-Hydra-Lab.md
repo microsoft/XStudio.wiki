@@ -4,9 +4,10 @@
 2. Install Python 3.7+ [link](https://www.python.org/downloads/release/python-3810/)
 3. Install Android SDK [link](https://developer.android.com/studio)
 4. Install Node.js [link](https://nodejs.org/en/download/)
-5. Install Appium execute `npm install -g appium`
-6. Install [WinAppdriver 1.2.1](https://github.com/microsoft/WinAppDriver/releases)
-7. Install FFmpeg: Download ffmpeg-release-essentials.7z from [link](https://www.gyan.dev/ffmpeg/builds/), unzip and add bin folder into PATH
+5. [Optional] Install Appium execute `npm install -g appium`
+6. [Optional] Install [WinAppdriver 1.2.1](https://github.com/microsoft/WinAppDriver/releases)
+7. [Optional] Install FFmpeg: Download ffmpeg-release-essentials.7z from [link](https://www.gyan.dev/ffmpeg/builds/), unzip and add bin folder into PATH
+8. Install [Gradle](https://gradle.org/) as the build tool by using the gradlew/gradlew.bat commandline.
 8. Config Environment Variables - **System variables** (take this as a reference)
 
 |Type| Variable Name| Example Value |
