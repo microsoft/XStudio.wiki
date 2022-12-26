@@ -48,9 +48,11 @@ Go to react folder, & run:
 
 ```bash
 cd react
-npm install
+npm ci
 npm run pub
 ```
+
+You may refer to the [README](https://github.com/microsoft/HydraLab/blob/main/react/README.md) to learn more about the WebUI project.
 
 ## Config Hydra Lab Center
 
