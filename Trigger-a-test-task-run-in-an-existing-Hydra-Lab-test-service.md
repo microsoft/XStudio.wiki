@@ -2,7 +2,7 @@
 
 ## Gradle Plugin
 1. Add the Gradle plugin to your build.gradle.
-- see [7. README List of Sub Components](https://github.com/microsoft/Hydra-Lab/wiki/7.-README-List-of-Sub-Components#gradle-plugin) for details of simple usage of Gradle plugin.
+- see [Gradle plugin README](https://github.com/microsoft/HydraLab/blob/main/gradle_plugin/README.md) for details of simple usage of Gradle plugin.
 - see [8. Update Notes](https://github.com/microsoft/Hydra-Lab/wiki/8.-Update-Notes#gradle-plugin) for brief release notes of the latest versions.
 2. Apply Gradle plugin in your project:
    ```
