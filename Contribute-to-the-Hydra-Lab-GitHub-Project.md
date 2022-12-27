@@ -1,3 +1,5 @@
+This wiki will guide you through the dev environment set, build, and project run. Please refer to [CONTRIBUTING.md](https://github.com/microsoft/HydraLab/blob/main/CONTRIBUTING.md) if you care more about the collaboration model, PR review, or coding conventions.
+
 ## Prepare your IDE
 
 We recommend using [IntelliJ IDEA](https://www.jetbrains.com/idea/) as the Java/SpringBoot project IDE, and the community edition would suffice. 
