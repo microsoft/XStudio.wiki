@@ -58,7 +58,7 @@ You may refer to the [README](https://github.com/microsoft/HydraLab/blob/main/re
 
 ## Config Hydra Lab Center
 
-Add an application.yml file in the Hydra Lab root folder. If you want to enable OAuth2, please set up an AAD Client in [Azure](https://portal.azure.com/#view/Microsoft_AAD_RegisteredApps/ApplicationsListBlade) and modify ${the spring.security.oauth2.enabled} in application.yml to true value. [more](./Integrate-Hydra-Lab-test-center-with-Microsoft-AAD-authentication-service)
+If you want to enable OAuth2, please set up an AAD Client in [Azure](https://portal.azure.com/#view/Microsoft_AAD_RegisteredApps/ApplicationsListBlade) and set the `spring.security.oauth2.enabled` in `application.yml` to `true`. [more](./Integrate-Hydra-Lab-test-center-with-Microsoft-AAD-authentication-service)
 
 If you want a quick pilot and don't care about the Oauth2 enablement, then simply **build and run the Hydra Lab center service in localhost.**
 
