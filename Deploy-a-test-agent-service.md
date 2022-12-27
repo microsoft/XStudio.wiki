@@ -59,8 +59,9 @@ gradlew :agent:bootJar
 ![image](https://user-images.githubusercontent.com/26757995/184077269-bf103c79-bbe4-418a-ab29-b018aa3a0457.png)
 
 5. Modify application.yml or config/application.yml (a sample configuration is available here: [sample YAML config](https://github.com/microsoft/HydraLab/blob/main/agent/application-sample.yml))
+
    - app.registry.server
-     - The host name + port of the center server. For instance if it's running on a machine with hostname of testagent.hydralab.com and servicing on port 9886, then this value should be "testagent.hydralab.com:9886".
+     - The hostname + port of the center server. For instance, if it's running on a machine with the hostname of testagent.hydralab.com and servicing on port 9886, then this value should be "testagent.hydralab.com:9886".
    - app.registry.id
    - app.registry.secret
    - app.registry.name
