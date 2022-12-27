@@ -58,26 +58,26 @@ You may refer to the [README](https://github.com/microsoft/HydraLab/blob/main/re
 
 ## Config Hydra Lab Center
 
-Add an application.yml file in Hydra-Lab root folder. If you want to enable OAuth2, please set up an AAD Client in [Azure](https://portal.azure.com/#view/Microsoft_AAD_RegisteredApps/ApplicationsListBlade) and modify ${the spring.security.oauth2.enabled} in application.yml to true value. [more](./How-to-Integrate-with-Microsoft-AAD)
+Add an application.yml file in the Hydra Lab root folder. If you want to enable OAuth2, please set up an AAD Client in [Azure](https://portal.azure.com/#view/Microsoft_AAD_RegisteredApps/ApplicationsListBlade) and modify ${the spring.security.oauth2.enabled} in application.yml to true value. [more](./Integrate-Hydra-Lab-test-center-with-Microsoft-AAD-authentication-service)
 
-```text
-spring:
-  security:
-    oauth2:
-      enabled: false
-      client:
-        registration:
-          azure-client:
-            client-id: ${MICROSOFT_PROVIDER_CLIENT_ID}
-            client-secret: ${MICROSOFT_PROVIDER_AUTHENTICATION_SECRET}
+If you want a quick pilot and don't care about the Oauth2 enablement, then simply **build and run the Hydra Lab center service in localhost.**
 
-app:
-  # Mail Address Format
-  default-user: ${DEFAULT_USER}
-  blob:
-    connection: ${BLOB_CONNECTION_STR}
-    CDNUrl: ${CDN_URL}
+> Note: Hydra Lab uses [Azure Blob Storage](https://azure.microsoft.com/en-us/products/storage/blobs/) as a cloud file storage solution to persist log files, video, app packages, etc. Please go to your Azure portal and open an Azure blob storage account, and get the [connection string](https://learn.microsoft.com/en-us/azure/storage/common/storage-configure-connection-string), 
+and place it in the env var with the name **BLOB_CONNECTION_STR**. Then you can run the center jar with the following command:
+
+```bash
+# In the project root, switch to react folder to build the Web front.
+cd react
+npm ci
+npm run pub
+# Get back to the project root, and build the center runnable Jar
+cd ..
+gradlew :center:bootJar
+# Run it, and then visit http://localhost:9886/portal/index.html#/
+java -jar center/build/libs/center.jar
+# Then visit http://localhost:9886/portal/index.html#/auth to generate a new agent ID and agent secret.
 ```
+
 
 ### 5.Config Hydra Lab Agent
 
