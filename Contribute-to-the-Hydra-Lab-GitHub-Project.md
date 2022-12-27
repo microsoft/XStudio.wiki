@@ -58,9 +58,9 @@ You may refer to the [README](https://github.com/microsoft/HydraLab/blob/main/re
 
 ## Config Hydra Lab Center
 
-If you want to enable OAuth2, please set up an AAD Client in [Azure](https://portal.azure.com/#view/Microsoft_AAD_RegisteredApps/ApplicationsListBlade) and set the `spring.security.oauth2.enabled` in `application.yml` to `true`. [more](./Integrate-Hydra-Lab-test-center-with-Microsoft-AAD-authentication-service)
+If you want to enable OAuth2, please set up an AAD Client in [Azure](https://portal.azure.com/#view/Microsoft_AAD_RegisteredApps/ApplicationsListBlade) and set the `spring.security.oauth2.enabled` in `application.yml` to `true`. [Learn more](./Integrate-Hydra-Lab-test-center-with-Microsoft-AAD-authentication-service).
 
-If you want a quick pilot and don't care about the Oauth2 enablement, then simply **build and run the Hydra Lab center service in localhost.**
+If you want a quick pilot and don't care about the Oauth2 enablement, then simply leave the `spring.security.oauth2.enabled` with `false`, and **build and run the Hydra Lab center service in localhost with the following commands.**
 
 > Note: Hydra Lab uses [Azure Blob Storage](https://azure.microsoft.com/en-us/products/storage/blobs/) as a cloud file storage solution to persist log files, video, app packages, etc. Please go to your Azure portal and open an Azure blob storage account, and get the [connection string](https://learn.microsoft.com/en-us/azure/storage/common/storage-configure-connection-string), 
 and place it in the env var with the name **BLOB_CONNECTION_STR**. Then you can run the center jar with the following command:
@@ -70,7 +70,7 @@ and place it in the env var with the name **BLOB_CONNECTION_STR**. Then you can 
 cd react
 npm ci
 npm run pub
-# Get back to the project root, and build the center runnable Jar
+# Get back to the project root, and assemble the center runnable Jar
 cd ..
 gradlew :center:bootJar
 # Run it, and then visit http://localhost:9886/portal/index.html#/
