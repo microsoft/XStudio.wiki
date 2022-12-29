@@ -33,3 +33,8 @@ The test center service (running in the cloud) and test agent service (running o
 ## Known Security Issues
 
 All known issues are tracked in [HydraLab issues](https://github.com/microsoft/HydraLab/issues)
+
+# About
+
+We started the Hydra Lab project within Microsoft around mid-2021, leveraging the Microsoft Hackathon opportunity, to power the testing of [Link to Windows](https://support.microsoft.com/en-us/topic/introducing-microsoft-phone-link-and-link-to-windows-2e4bb4c0-f99a-4464-92a8-5264c7c39734) and [Microsoft Launcher](https://play.google.com/store/apps/details?id=com.microsoft.launcher) projects. And after months of endeavor by the team, the project is becoming more and more full-fledged and supporting more teams' testing practices within Microsoft, making the test automation ecosystem a little better place to live. Kudos to the team!
+
