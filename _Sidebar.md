@@ -1,5 +1,5 @@
 Introduction:
-  * [Home](./Home)
+  * [Introduction](./Introduction)
 
 User manual:
   * [Deploy a test agent service](./Deploy-a-test-agent-service)
