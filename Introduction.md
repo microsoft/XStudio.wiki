@@ -1,4 +1,4 @@
-# Introduction: What is Hydra Lab?
+# What is Hydra Lab?
 
 Hydra Lab is a framework that can help you easily build an intelligent cloud testing platform utilizing the devices in hand.
 
