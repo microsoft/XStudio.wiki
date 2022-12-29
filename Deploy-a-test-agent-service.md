@@ -46,7 +46,7 @@ to setup the environment.
 | Appium | APPIUM_BINARY_PATH | C:\Users\demo\AppData\Roaming\npm\node_modules\appium\build\lib\main.js |
 | FFmpeg | Path| C:\Program Files\ffmpeg-4.4.1-essentials_build\bin |
 
-## 2. Install & Setup Agent
+## 2. Install & Setup Agent on Windows Machine
 1. Register an agent in **Hydra Lab Center** WebSite. (Please contact hydra_lab_support@microsoft.com if you are Microsoft FTE and want to use the MS internal network)
 
 ![image](https://user-images.githubusercontent.com/26757995/174573510-205ba43a-bacd-4f33-91bb-db8019c90eb8.png)
@@ -75,7 +75,7 @@ gradlew :agent:bootJar
 
 ![image](https://user-images.githubusercontent.com/26757995/174573634-63868e2c-690e-4435-997b-ae2c0b88c558.png)
 
-6. Open cmd/powershell, execute command : **.\AgentInstaller.exe install**
+6. Install it as a Windows Service: open cmd/powershell, execute command : **.\AgentInstaller.exe install**
 
 ![image](https://user-images.githubusercontent.com/26757995/174571940-2f17f145-a960-439c-ad42-e1f3384c8d85.png)
 
