@@ -31,6 +31,5 @@ The test center service (running in the cloud) and test agent service (running o
 - In [center project](https://github.com/microsoft/HydraLab/tree/main/center), com.microsoft.devices.network.center.socket.CenterDeviceSocketEndpoint deal with serving the WebSocket clients, com.microsoft.devices.network.center.socket.CenterDeviceSocketEndpoint deals with session management, business logic and auth.
 
 ## Known Security Issues
-### Caused by the dependencies of Rechart 
-Will follow up the update of Recharts and track by this issue.
-https://github.com/microsoft/HydraLab/issues/111
+
+All known issues are tracked in [HydraLab issues](https://github.com/microsoft/HydraLab/issues)
