@@ -46,7 +46,7 @@ to setup the environment.
 | Appium | APPIUM_BINARY_PATH | C:\Users\demo\AppData\Roaming\npm\node_modules\appium\build\lib\main.js |
 | FFmpeg | Path| C:\Program Files\ffmpeg-4.4.1-essentials_build\bin |
 
-## 2. Install & Setup Agent on Windows Machine
+## Install & Setup Agent Service on Windows
 1. Register an agent in **Hydra Lab Center** WebSite. (Please contact hydra_lab_support@microsoft.com if you are Microsoft FTE and want to use the MS internal network)
 
 ![image](https://user-images.githubusercontent.com/26757995/174573510-205ba43a-bacd-4f33-91bb-db8019c90eb8.png)
