@@ -1,7 +1,7 @@
 > If you are a Microsoft FTE and want to onboard to the internal Hydra Lab testing service, please visit [our SharePoint site](https://microsoftapc.sharepoint.com/teams/MMXDocument/SitePages/Hydra-Lab-test-automation-service-onboarding-guideline.aspx) to learn more about the internal service instance.
 
-## 1. Set Up PC Environment 
-### Android Agent
+## Set Up Your PC Environment 
+### For Android Agent
 
 You can try the **installer-Android.ps1** script to set up a new Windows agent for Android if the PC is brand new or its environment is clean enough. 
 [installer.zip](https://github.com/microsoft/Hydra-Lab/files/9306685/installer.zip)
@@ -79,7 +79,7 @@ gradlew :agent:bootJar
 
 ![image](https://user-images.githubusercontent.com/26757995/174571940-2f17f145-a960-439c-ad42-e1f3384c8d85.png)
 
-## 3. Start/Stop Agent
+## Start/Stop a Windows Agent Service
 1. Open Windows Services and find a service named **Hydra Lab Agent Service**.
 
 ![image](https://user-images.githubusercontent.com/26757995/174572881-223cbf12-bd52-4e6e-9090-47c6927c29f2.png)
@@ -88,7 +88,14 @@ gradlew :agent:bootJar
 
 ![image](https://user-images.githubusercontent.com/26757995/174573003-e9d7c81d-3ae2-4da7-a5f5-aa5ccb3280ec.png)
 
-3. if start success, the agent will show in HydraLab. BTW, only the agent connected with devices will be displayed on the page.
+3. if it starts successfully, the agent will show up in HydraLab center portal. BTW, only the agent connected with devices will be displayed on the page.
 
 ![image](https://user-images.githubusercontent.com/26757995/174573180-272422c9-1323-451e-96c0-5a3136daf0ce.png)
 
+## Test Device Onboarding
+
+### Android Phone
+
+To ensure your Android Test Phone can be stably connected to the agent/center service, please [turn on the Android Debug mode](https://developer.android.com/studio/debug/dev-options#enable) on your phone and connect the phone to the PC with cable or [ADB wireless mode](https://developer.android.com/studio/command-line/adb#connect-to-a-device-over-wi-fi)([Guideline 2](https://medium.com/android-news/wireless-debugging-through-adb-in-android-using-wifi-965f7edd163a)).
+
+After a successful test run, you will find that a new app is installed on the phone called "HydraLab Client", which chiefly helps record test run videos on the phone. You can add it to the battery save mode whitelist to secure the recording service running consistently. We have pragmatically enabled it with [this relevant code](https://github.com/microsoft/HydraLab/blob/aa540c527838028cdc333436abf341f3ae87e4d5/android_client/app/src/main/AndroidManifest.xml#L12), but on some phone you may need to configure it manually in the page: Settings > Battery > Battery Optimization.
