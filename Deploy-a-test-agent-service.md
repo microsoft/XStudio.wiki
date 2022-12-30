@@ -96,6 +96,6 @@ gradlew :agent:bootJar
 
 ### Android Phone
 
-To ensure your Android Test Phone can be stably connected to the agent/center service, please [turn on the Android Debug mode](https://developer.android.com/studio/debug/dev-options#enable) on your phone and connect the phone to the PC with cable or [ADB wireless mode](https://developer.android.com/studio/command-line/adb#connect-to-a-device-over-wi-fi)([Guideline 2](https://medium.com/android-news/wireless-debugging-through-adb-in-android-using-wifi-965f7edd163a)).
+To ensure your Android Test Phone can be stably connected to the agent/center service, please [turn on the Android Debug mode](https://developer.android.com/studio/debug/dev-options#enable) on your phone and connect the phone to the PC with cable or [ADB wireless mode](https://developer.android.com/studio/command-line/adb#connect-to-a-device-over-wi-fi)([Another guideline](https://medium.com/android-news/wireless-debugging-through-adb-in-android-using-wifi-965f7edd163a)).
 
 After a successful test run, you will find that a new app is installed on the phone called "HydraLab Client", which chiefly helps record test run videos on the phone. You can add it to the battery save mode whitelist to secure the recording service running consistently. We have pragmatically enabled it with [this relevant code](https://github.com/microsoft/HydraLab/blob/aa540c527838028cdc333436abf341f3ae87e4d5/android_client/app/src/main/AndroidManifest.xml#L12), but on some phone you may need to configure it manually in the page: Settings > Battery > Battery Optimization.
