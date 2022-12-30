@@ -4,7 +4,7 @@
 ### For Android Agent
 
 You can try the **installer-Android.ps1** script to set up a new Windows agent for Android if the PC is brand new or its environment is clean enough. 
-[installer.zip](https://github.com/microsoft/Hydra-Lab/files/9306685/installer.zip)
+[installer.zip](https://github.com/microsoft/Hydra-Lab/files/9306685/installer.zip). We are leveraging the [winsw](https://github.com/winsw/winsw) to wrap and manage the Spring Boot agent Jar application as a Windows service.
 
 
 ### For iOS-Windows agent, the following 2 tools need to be installed
