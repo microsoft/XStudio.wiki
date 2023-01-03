@@ -54,7 +54,7 @@ npm ci
 npm run pub
 ```
 
-If you encounter the error: `Error: error:0308010C:digital envelope routines::unsupported`, set the System Variable `NODE_OPTIONS` as `--openssl-legacy-provider` and then restart the terminal.
+> If you encounter the error: `Error: error:0308010C:digital envelope routines::unsupported`, set the System Variable `NODE_OPTIONS` as `--openssl-legacy-provider` and then restart the terminal.
 
 You may refer to the [README](https://github.com/microsoft/HydraLab/blob/main/react/README.md) to learn more about the WebUI project.
 
