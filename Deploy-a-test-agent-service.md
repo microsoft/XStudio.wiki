@@ -102,4 +102,4 @@ After a successful test run, you will find that a new app is installed on the ph
 
 ### iPhone
 
-After connecting the iPhone and PC with a USB wire, you need to [Choose "trust the computer"](https://support.apple.com/en-us/HT202778#:~:text=Change%20your%20settings%20for%20trusted%20computers&text=Go%20to%20Settings%20%3E%20General%20%3E%20Transfer,whether%20you%20trust%20that%20computer.) on the phone. And then you need to install the [WebDriverAgent(WDA)](https://github.com/facebookarchive/WebDriverAgent) on the phone.
+After connecting the iPhone and PC with a USB wire, you need to [Choose "trust the computer"](https://support.apple.com/en-us/HT202778#:~:text=Change%20your%20settings%20for%20trusted%20computers&text=Go%20to%20Settings%20%3E%20General%20%3E%20Transfer,whether%20you%20trust%20that%20computer.) on the phone. And then you need to install the [WebDriverAgent(WDA)](https://github.com/facebookarchive/WebDriverAgent) on the phone, which is the same one used in [Appium iOS testing](https://github.com/appium/ruby_lib/blob/2adbb0e03e55f57f0c4001d1577d1577dfd63ae2/docs/ios_xcuitest.md#xcuitest)
