@@ -38,3 +38,8 @@ All known issues are tracked in [HydraLab issues](https://github.com/microsoft/H
 
 We started the Hydra Lab project within Microsoft around mid-2021, leveraging the Microsoft Hackathon opportunity, to power the testing of [Link to Windows](https://support.microsoft.com/en-us/topic/introducing-microsoft-phone-link-and-link-to-windows-2e4bb4c0-f99a-4464-92a8-5264c7c39734) and [Microsoft Launcher](https://play.google.com/store/apps/details?id=com.microsoft.launcher) projects. And after months of endeavor by the team, the project is becoming more and more full-fledged and supporting more teams' testing practices within Microsoft, making the test automation ecosystem a little better place to live. Kudos to the team!
 
+## Name Origins
+
+[Hydra](https://en.wikipedia.org/wiki/Lernaean_Hydra) is a many-headed serpent in Greek mythology, and we use this to demonstrate the multifunctional and scalability of the framework:
+
+![image](https://user-images.githubusercontent.com/8344245/210305022-052e6b31-f6e6-40f2-854e-f8039a25ad4e.png)
