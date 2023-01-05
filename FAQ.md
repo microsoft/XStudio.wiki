@@ -19,3 +19,6 @@ Then, click manage button and add device button
 
 ![image](https://user-images.githubusercontent.com/26757995/197465154-a8255572-d3e5-4582-901d-df6016887444.png)
 
+## Q: For Espresso testing, how do we get the details of individual test run start and end programmatically?
+
+We are leveraging the [ddmlib](https://android.googlesource.com/platform/tools/base/+/tools_r22/ddmlib/src/main/java/com/android/ddmlib) to do the test, and in this [HydraLab/EspressoRunner.java](https://github.com/microsoft/HydraLab/blob/321ea24c5e221f5b975f6530b3a4971195c9d30b/agent/src/main/java/com/microsoft/hydralab/agent/runner/espresso/EspressoRunner.java) we leveraged the InstrumentationResultParser with a listener to get the start and end callback. This parser get the instrument command output and parse it to achieve the time.
