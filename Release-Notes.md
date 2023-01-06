@@ -1,6 +1,9 @@
 ## Hydra Lab 
 
 ## Gradle Plugin
+- 1.0.41
+  - Add retry logic for conditions of HTTP code not being 200;
+  - Add API of canceling tasks;
 - 1.0.37
   - **[Config changed]** Change parameter "testAppPath" of T2C_JSON from required to optional;
   - Update logic of setting default value of testScope and testSuiteName;
