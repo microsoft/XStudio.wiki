@@ -1,6 +1,8 @@
 ## Hydra Lab 
 
 ## Gradle Plugin
+- 1.0.42
+  - Add optional params neededPermissions and deviceActions;
 - 1.0.41
   - Add retry logic for conditions of HTTP code not being 200;
   - Add API of canceling tasks;
