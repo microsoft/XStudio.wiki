@@ -4,17 +4,17 @@
 ### For Android Agent
 
 You can try the **installer-Android.ps1** script to set up a new Windows agent for Android if the PC is brand new or its environment is clean enough. 
-[installer.zip](https://github.com/microsoft/Hydra-Lab/files/9306685/installer.zip). We are leveraging the [winsw](https://github.com/winsw/winsw) to wrap and manage the Spring Boot agent Jar application as a Windows service.
+[Hydra_Agent_Installer_Windows.zip](https://github.com/microsoft/HydraLab/releases/latest/download/Hydra_Agent_Installer_Windows.zip). We are leveraging the [winsw](https://github.com/winsw/winsw) to wrap and manage the Spring Boot agent Jar application as a Windows service.
 
 
 ### For iOS-Windows agent, the following 2 tools need to be installed
 1. Install iTunes on Microsoft store (The iOS devices need to connected to iTunes and set as a trusted device). 
 2. Install tidevice: pip3 install -U "tidevice[openssl]"
-3. We also provide a script named as **installer-iOS.ps1** for iOS-Windows agent. [installer.zip](https://github.com/microsoft/Hydra-Lab/files/9306685/installer.zip)
+3. We also provide a script named as **installer-iOS.ps1** for iOS-Windows agent. [installer.zip](https://github.com/microsoft/HydraLab/releases/latest/download/Hydra_Agent_Installer_Windows.zip)
 
 
 ### iOS-Mac agent
-1. Install: You can run the installer.sh script in this zip [Hydra -  ios Mac agent installer.zip](https://github.com/microsoft/Hydra-Lab/files/9306667/Hydra.-.ios.Mac.agent.installer.zip)
+1. Install: You can run the installer.sh script in this zip [Hydra_Agent_Installer_Mac.zip](https://github.com/microsoft/HydraLab/releases/latest/download/Hydra_Agent_Installer_Mac.zip)
 to setup the environment.
 2. Restart: Install: You can run the restartAgent.sh script in zip of first step.
 
@@ -46,21 +46,21 @@ to setup the environment.
 | Appium | APPIUM_BINARY_PATH | C:\Users\demo\AppData\Roaming\npm\node_modules\appium\build\lib\main.js |
 | FFmpeg | Path| C:\Program Files\ffmpeg-4.4.1-essentials_build\bin |
 
-## Install & Setup Agent Service on Windows
+## Setup Hydra Lab Agent on Windows
 1. Register an agent in **Hydra Lab Center** WebSite. (Please contact hydra_lab_support@microsoft.com if you are Microsoft FTE and want to use the MS internal network)
 
 ![image](https://user-images.githubusercontent.com/26757995/174573510-205ba43a-bacd-4f33-91bb-db8019c90eb8.png)
 
 2. Create a new **folder** in you PC.
-3. Build the agent project as **agent.jar** and copy the file to the **folder**. To build the agent, run the following command in the project root dir:
+3. Download the latest [agent.jar](https://github.com/microsoft/HydraLab/releases/latest/download/agent.jar) or build the agent project as **agent.jar**. Then, copy the file to the **folder**. To build the agent, run the following command in the project root dir:
 ```bash
 gradlew :agent:bootJar
 ```
-4. Unzip [Agent Install.zip](https://github.com/microsoft/Hydra-Lab/files/9306692/Agent.Install.zip) to the **folder**, the folder shows like this picture.
+4. Unzip [Hydra_Agent_Installer_Windows.zip](https://github.com/microsoft/HydraLab/releases/latest/download/Hydra_Agent_Installer_Windows.zip) to the **folder**, the folder shows like this picture.
 
-![image](https://user-images.githubusercontent.com/26757995/184077269-bf103c79-bbe4-418a-ab29-b018aa3a0457.png)
+![image](https://user-images.githubusercontent.com/26757995/212006511-73307f3d-deb4-4bab-8c34-314b378ae9b8.png)
 
-5. Modify application.yml or config/application.yml (a sample configuration is available here: [sample YAML config](https://github.com/microsoft/HydraLab/blob/main/agent/application-sample.yml))
+5. Modify application-sample.yml (a sample configuration is available here: [sample YAML config](https://github.com/microsoft/HydraLab/blob/main/agent/application-sample.yml))
 
    - app.registry.server
      - The hostname + port of the center server. For instance, if it's running on a machine with the hostname of testagent.hydralab.com and servicing on port 9886, then this value should be "testagent.hydralab.com:9886".
@@ -75,22 +75,32 @@ gradlew :agent:bootJar
 
 ![image](https://user-images.githubusercontent.com/26757995/174573634-63868e2c-690e-4435-997b-ae2c0b88c558.png)
 
-6. Install it as a Windows Service: open cmd/powershell, execute command : **.\AgentInstaller.exe install**
+## Start/Stop Hydra Lab Agent
+### 1. Android or iOS agent
+1. Install it as a Windows Service: open cmd/powershell (admin), execute command : **.\AgentService.exe install**
 
-![image](https://user-images.githubusercontent.com/26757995/174571940-2f17f145-a960-439c-ad42-e1f3384c8d85.png)
+![image](https://user-images.githubusercontent.com/26757995/212007378-db1c602f-1e26-4827-9e9e-d84284a064dc.png)
 
-## Start/Stop a Windows Agent Service
-1. Open Windows Services and find a service named **Hydra Lab Agent Service**.
+2. Open Windows Services and find a service named **Hydra Lab Agent Service**.
 
 ![image](https://user-images.githubusercontent.com/26757995/174572881-223cbf12-bd52-4e6e-9090-47c6927c29f2.png)
 
-2. You can start/stop the service.
+3. You can start/stop the service.
 
 ![image](https://user-images.githubusercontent.com/26757995/174573003-e9d7c81d-3ae2-4da7-a5f5-aa5ccb3280ec.png)
 
-3. if it starts successfully, the agent will show up in HydraLab center portal. BTW, only the agent connected with devices will be displayed on the page.
+4. If it starts successfully, the agent will show up in HydraLab center portal. BTW, only the agent connected with devices will be displayed on the page.
 
 ![image](https://user-images.githubusercontent.com/26757995/174573180-272422c9-1323-451e-96c0-5a3136daf0ce.png)
+
+### 2. Cross-platform agent (Windows + Android)
+
+#### PS. The WinAppDriver can't work normally if started by Windows Service.[Issue link](https://github.com/microsoft/WinAppDriver/issues/1772)
+1. Update **restartAgent.bat**. Comment line18,31 and uncomment line 20,29.
+
+![image](https://user-images.githubusercontent.com/26757995/212009038-caa75de8-7465-49e6-a1d6-7e8ac28bcf90.png)
+
+2. Start agent directly: open cmd/powershell (admin); cd to the install folder; execute **restartAgent.bat** script
 
 ## Test Device Onboarding
 
