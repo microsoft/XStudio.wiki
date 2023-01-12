@@ -96,7 +96,7 @@ gradlew :agent:bootJar
 ### 2. Cross-platform agent (Windows + Android)
 
 #### PS. The WinAppDriver can't work normally if started by Windows Service.[Issue link](https://github.com/microsoft/WinAppDriver/issues/1772)
-1. Update **restartAgent.bat**. Comment line18,31 and uncomment line 20,29.
+1. Update **restartAgent.bat**: comment line18,31 and uncomment line 20,29.
 
 ![image](https://user-images.githubusercontent.com/26757995/212009038-caa75de8-7465-49e6-a1d6-7e8ac28bcf90.png)
 
