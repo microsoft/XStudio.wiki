@@ -77,19 +77,21 @@ gradlew :agent:bootJar
 
 ## Start/Stop Hydra Lab Agent
 ### 1. Android or iOS agent
-1. Install it as a Windows Service: open cmd/powershell (admin), execute command : **.\AgentService.exe install**
+1. Setup log file location: modify **AgentService.xml** and replace {LOG_FILE_LOCATION}
+
+2. Install it as a Windows Service: open cmd/powershell (admin), execute command : **.\AgentService.exe install**
 
 ![image](https://user-images.githubusercontent.com/26757995/212007378-db1c602f-1e26-4827-9e9e-d84284a064dc.png)
 
-2. Open Windows Services and find a service named **Hydra Lab Agent Service**.
+3. Open Windows Services and find a service named **Hydra Lab Agent Service**.
 
 ![image](https://user-images.githubusercontent.com/26757995/174572881-223cbf12-bd52-4e6e-9090-47c6927c29f2.png)
 
-3. You can start/stop the service.
+4. You can start/stop the service.
 
 ![image](https://user-images.githubusercontent.com/26757995/174573003-e9d7c81d-3ae2-4da7-a5f5-aa5ccb3280ec.png)
 
-4. If it starts successfully, the agent will show up in HydraLab center portal. BTW, only the agent connected with devices will be displayed on the page.
+5. If it starts successfully, the agent will show up in HydraLab center portal. BTW, only the agent connected with devices will be displayed on the page.
 
 ![image](https://user-images.githubusercontent.com/26757995/174573180-272422c9-1323-451e-96c0-5a3136daf0ce.png)
 
