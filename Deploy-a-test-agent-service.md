@@ -20,31 +20,39 @@ to setup the environment.
 
 ### You can also set up manually.
 
-1. Install Java sdk [link](https://www.oracle.com/kr/java/technologies/javase-downloads.html) (at least jdk 11)
-2. Install Python 3.7+ [link](https://www.python.org/downloads/release/python-3810/)
-3. Install Android sdk [link](https://developer.android.com/studio)
-4. Install Node.js [link](https://nodejs.org/en/download/)
-5. Install Appium execute `npm install -g appium`
-6. Install [WinAppdriver 1.2.1](https://github.com/microsoft/WinAppDriver/releases)
-7. Install FFmpeg: Download ffmpeg-release-essentials.7z from [link](https://www.gyan.dev/ffmpeg/builds/), unzip and add bin folder into PATH
-8. Config Environment Variables - **System variables** (take this as a reference)
 
+#### 1. Install dev kits:
+
+The following are fundamental:
+1. Install JDK/JRE [link](https://www.oracle.com/kr/java/technologies/javase-downloads.html) (at least JDK 11)
+2. Install Android SDK [link](https://developer.android.com/studio)
+3. Install FFmpeg: Download ffmpeg-release-essentials.7z from [link](https://www.gyan.dev/ffmpeg/builds/), unzip and add bin folder into PATH
+
+The following are required for the Appium test runner:
+1. Install Node.js [link](https://nodejs.org/en/download/)
+2. Install Appium execute `npm install -g appium`
+3. Install [WinAppdriver 1.2.1](https://github.com/microsoft/WinAppDriver/releases)
+
+And the below is for smart test runner:
+Required for smart test: Install Python 3.7+ [link](https://www.python.org/downloads/release/python-3810/)
+
+#### 2. Config Environment Variables - **System variables**
+
+Below is a table of configuration samples:
 |Type| Variable Name| Value |
 |--|--|--|
 | Java | JAVA_HOME |C:\Program Files\Java\jdk-11.0.14|
-| Java | CLASSPATH |.;%JAVA_HOME%\lib\dt.jar;%JAVA_HOME%\lib\tools.jar;|
 | Java | Path |%JAVA_HOME%\bin|
-| Java | Path |%JAVA_HOME%\jre\bin|
 | Python | Path | C:\Python38\|
 | Python | Path | C:\Python38\Scripts\|
+| FFmpeg | Path| C:\Program Files\ffmpeg-4.4.1-essentials_build\bin |
 | Android | ANDROID_HOME | C:\Users\demo\AppData\Local\Android\Sdk |
 | Android | ANDROID_PLATFORM_TOOLS | C:\Users\demo\AppData\Local\Android\Sdk\platform-tools |
-| Android | Path | %ANDROID_HOME% |
-| Android | Path | %ANDROID_PLATFORM_TOOLS% |
+| Android | Path | %ANDROID_HOME%\platform-tools |
 | Node | NODE_PATH | C:\Users\demo\AppData\Roaming\npm\node_modules |
 | Node | Path | C:\Users\demo\AppData\Roaming\npm;C:\Program Files\nodejs |
 | Appium | APPIUM_BINARY_PATH | C:\Users\demo\AppData\Roaming\npm\node_modules\appium\build\lib\main.js |
-| FFmpeg | Path| C:\Program Files\ffmpeg-4.4.1-essentials_build\bin |
+
 
 ## Setup Hydra Lab Agent on Windows
 1. Register an agent in **Hydra Lab Center** WebSite. (Please contact hydra_lab_support@microsoft.com if you are Microsoft FTE and want to use the MS internal network)
