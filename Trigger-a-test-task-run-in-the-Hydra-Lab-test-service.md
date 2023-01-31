@@ -2,32 +2,8 @@
 
 ## Gradle Plugin
 1. Add the Gradle plugin to your build.gradle.
-- see [Gradle plugin README](https://github.com/microsoft/HydraLab/blob/main/gradle_plugin/README.md) for details of simple usage of Gradle plugin.
-- see [Release Notes](https://github.com/microsoft/HydraLab/wiki/Release-Notes) for brief release notes of the latest versions.
-2. Apply Gradle plugin in your project:
-   ```
-   plugins {
-
-    id "com.microsoft.hydralab.client-util" version "$your_version"
-
-   }
-   apply plugin: "com.microsoft.hydralab.client-util"
-   ```
-   Or
-   ```
-   buildscript {
-       repositories {
-           maven {
-               url "https://plugins.gradle.org/m2/"
-           }
-           google()
-       }
-       dependencies {
-           classpath 'com.microsoft.hydralab:client_utils_gradle_plugin:$version'
-       }
-   }
-   apply plugin: "com.microsoft.hydralab.client-util"
-   ```
+- see [Gradle plugin README](https://github.com/microsoft/HydraLab/blob/main/gradle_plugin/README.md) for usage detail of Gradle plugin.
+- see [Release Notes](https://github.com/microsoft/HydraLab/wiki/Release-Notes) for brief release notes and version numbers of the latest versions.
 2. Run Gradle task **_requestHydraLabTest_** implemented in the Gradle plugin for running test.
    ```
     - task: Gradle@2
