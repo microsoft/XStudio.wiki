@@ -1,7 +1,7 @@
 # Trigger a test task from ADO pipeline
 
 ## Gradle Plugin
-1. Add the Gradle plugin to your build.gradle.
+1. Apply the Gradle plugin to your project.
 - see [Gradle plugin README](https://github.com/microsoft/HydraLab/blob/main/gradle_plugin/README.md) for usage detail of Gradle plugin.
 - see [Release Notes](https://github.com/microsoft/HydraLab/wiki/Release-Notes) for brief release notes and version numbers of the latest versions.
 2. Run Gradle task **_requestHydraLabTest_** implemented in the Gradle plugin for running test.
