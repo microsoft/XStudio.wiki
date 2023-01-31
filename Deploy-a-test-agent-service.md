@@ -120,7 +120,15 @@ To ensure your Android Test Phone can be stably connected to the agent/center se
 1. [Turn on the Android Debug mode](https://developer.android.com/studio/debug/dev-options#enable) on your phone and connect the phone to the PC with cable or [ADB wireless mode](https://developer.android.com/studio/command-line/adb#connect-to-a-device-over-wi-fi) ([Another guideline for wireless setup](https://medium.com/android-news/wireless-debugging-through-adb-in-android-using-wifi-965f7edd163a)).
 2. [Set the phone lock mode as 'None'](https://blog.esper.io/how-to-disable-the-lock-screen-on-android/) in the Phone lock screen setting page: Settings > Security > Screen Lock, and if prompted, enter your current lock screen code > None > Delete.
 
-After a successful test run, you will find that a new app is installed on the phone called "HydraLab Client", which chiefly helps record test run videos on the phone. You can add it to the battery save mode whitelist to secure the recording service running consistently. We have pragmatically enabled it with [this relevant code](https://github.com/microsoft/HydraLab/blob/aa540c527838028cdc333436abf341f3ae87e4d5/android_client/app/src/main/AndroidManifest.xml#L12) and [this](https://github.com/microsoft/HydraLab/blob/aa540c527838028cdc333436abf341f3ae87e4d5/android_client/app/src/main/java/com/microsoft/hydralab/android/client/MainActivity.java#L198), but on some phones with customized rom you may need to configure it manually in the Setting, e.g.: Settings > Battery > Battery Optimization.
+
+
+After a successful test run, you will find that a new app is installed on the phone called "HydraLab Client", which chiefly helps record test run videos on the phone. For some phones with customized rom (e.g.: Xiaomi), you may need to manually allow the HydarLab Client app display over other apps:
+
+![image](https://user-images.githubusercontent.com/30514480/215718578-cd62d10a-09fb-49bc-b704-375f61580867.png)
+
+You can also add the app to the battery save mode whitelist to secure the recording service running consistently. We have pragmatically enabled it with [this relevant code](https://github.com/microsoft/HydraLab/blob/aa540c527838028cdc333436abf341f3ae87e4d5/android_client/app/src/main/AndroidManifest.xml#L12) and [this](https://github.com/microsoft/HydraLab/blob/aa540c527838028cdc333436abf341f3ae87e4d5/android_client/app/src/main/java/com/microsoft/hydralab/android/client/MainActivity.java#L198), but on some phones with customized rom you may need to configure it manually in the Setting, e.g.: Settings > Battery > Battery Optimization.
+
+
 
 ### iPhone
 
