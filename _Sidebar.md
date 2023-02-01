@@ -8,7 +8,7 @@ User manual:
   * [FAQ](./FAQ)
 
 Developer guideline:
-  * [Contribute to the Hydra Lab GitHub Project](./Contribute-to-the-Hydra-Lab-GitHub-Project)
+  * [Dev Environment Setup](./Dev-Environment-Setup)
   * [Integrate Hydra Lab test center with Microsoft AAD authentication service](./Integrate-Hydra-Lab-test-center-with-Microsoft-AAD-authentication-service)
   * [Upgrade the test agent service from center service](./Upgrade-the-test-agent-service-from-center-service)
 
