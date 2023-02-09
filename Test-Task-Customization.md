@@ -84,6 +84,7 @@ The commands can be configured in application.yml.
 2. when: setUp or tearDown. Used to specify the execute timing.
 3. suite-class-matcher: Regular expression. Used to match the suite class of test task.
 4. inline: Command script. Will be executed line-by-line on target device.
+
 For example,
 ```
 app:
