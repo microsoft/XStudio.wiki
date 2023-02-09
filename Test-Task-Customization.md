@@ -31,7 +31,11 @@ When trigger a test task, you can set up the permissions needed to be grant befo
 
 
 # Device Action
-When trigger a test task, you can customize some actions to setup the devices at different timing.
+
+In the RESTful API, a test task is described thru the TestTaskSpec object, where you can specify the device actions for each test run in the following structure:
+![TestSpecDesign](https://github.com/microsoft/HydraLab/raw/main/docs/images/UML/test_task_spec_design.png)
+
+When triggering a test task, you can customize some actions to set up the devices at different lifecycle stages.
 ![image](https://user-images.githubusercontent.com/26757995/217737563-1bdeaaa5-d5f8-48d9-a4ce-18e8fc6c2156.png)
 For Example:
 ```
