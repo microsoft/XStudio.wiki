@@ -11,7 +11,9 @@ In the **Runner** page, you can upload attachments to a package set.
 |T2C Json| Only work for T2C test. |
 
 ### Load Type
-Only work when the **File Type** is **Common file**.
+Only work when the **File Type** is **Common file**. Copy or unzip the attachment to **Load Dir**.
+![image](https://user-images.githubusercontent.com/26757995/217752812-47347740-ce8b-4e1b-be06-10143ca96f78.png)
+
 
 ### Load Dir
 Only work when the **File Type** is **Common file** and can't be empty. The format should be like **firstLevelFolder/secondLevelFolder**, and the **firstLevelFolder **will be generate under **AgentInstallFolder**. 
