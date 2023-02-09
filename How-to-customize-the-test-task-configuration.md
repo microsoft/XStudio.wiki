@@ -58,7 +58,7 @@ For Example:
 }
 ```
 
-## Push File to Device
+### Push File to Device
 ```
 {
 	"method": "pushFileToDevice",
@@ -69,7 +69,7 @@ For Example:
 2. filePathOnDevice: The file path on device. For example, **/sdcard/Movies/testfile/**
 
 
-## Pull File from Device
+### Pull File from Device
 ```
 {
 	"method": "pullFileFromDevice",
