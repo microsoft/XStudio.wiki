@@ -8,7 +8,7 @@ In the **Runner** page, you can upload attachments to a package set.
 |--|--|
 |Windows App| Will be installed by the command like _Add-AppxPackage -ForceApplicationShutdown -forceupdatefromanyversion_ before testing. |
 |Common file| Will be loaded to the **Load Dir** by the chosen **Load Type** |
-|T2C Json| Just used for T2C test. |
+|T2C Json| Only work for T2C test. |
 
 ### Load Type
 Only work when the **File Type** is **Common file**.
