@@ -7,7 +7,8 @@
   - Removed optional param extraArgs as it's equivalent to use param type directly;
   - Notice: some params will be deprecated in later updates.
     - YAML config supports only the new param names, and old param names work in configs from inline command or gradle.properties.
-    - Current compatible names are as below (mapping from old to new):
+      - If you want to migrate the original command/gradle.properties config to YAML config, names need to be updated.
+    - Current equivalent names are as below (mapping from old to new):
       - instrumentationArgs -> testRunArgs
       - type -> triggerType
       - tag -> artifactTag
