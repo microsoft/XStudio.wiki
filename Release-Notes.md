@@ -9,7 +9,7 @@
     - YAML config supports only the new param names, and old param names work in configs from inline command or gradle.properties.
       - If you want to migrate the original command/gradle.properties config to YAML config, names need to be updated.
     - Current equivalent names are as below (mapping from old to new):
-      - instrumentationArgs -> testRunArgs **[Upgrade required for Hydra Lab Release@1.8.1]**
+      - instrumentationArgs -> testRunArgs **[Upgrade required for Hydra Lab Release@1.8.1 in 2/16/2023]**
       - type -> triggerType
       - tag -> artifactTag
       - deviceTestCount -> testRound
