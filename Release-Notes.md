@@ -1,6 +1,9 @@
 ## Hydra Lab 
 
 ## Gradle Plugin
+- 1.1.0
+  - Added optional param ymlConfigFile, params can now be configured through custom yaml file (see more in latest [README](https://github.com/microsoft/HydraLab/gradle_plugin/[src/main/resources/template/gradle.properties](https://github.com/microsoft/HydraLab/gradle_plugin/README.md)) and template: [testSpec.yml](https://github.com/microsoft/HydraLab/gradle_plugin/template/testSpec.yml));
+  - Will be 
 - **[STABLE]** 1.0.45
   - Fixed NPE issue occurred in 1.0.43;
 - 1.0.43
@@ -35,7 +38,7 @@
   - **[Test result path changed]** Updated test result path prefix to "${buildDir}/testResult";
 - 1.0.26
   - Parameter "teamName" no longer has default value, default value will be set in Backend using requestor's default team name when requestor is under any team.
-- 1.0.25 - See more in latest [template: gradle.properties](https://github.com/microsoft/HydraLab/blob/main/gradle_plugin/src/main/resources/template/gradle.properties).
+- 1.0.25 - See more in latest [template: gradle.properties](https://github.com/microsoft/HydraLab/gradle_plugin/src/main/resources/template/gradle.properties).
   - **[Config changed]** Added required parameter "teamName" for test of all types, default value is "Default".
   - **[Config changed]** "appApkPath" renamed to "appPath", "testApkPath" renamed to "testAppPath".
   - **[Config changed]** Added required parameter "attachmentConfigPath" for uploading attachments of tests of all types, value should be the path to a JSON config file, JSON file schema:
