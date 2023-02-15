@@ -2,8 +2,14 @@
 
 ## Gradle Plugin
 - 1.1.0
-  - Added optional param ymlConfigFile, params can now be configured through custom yaml file (see more in latest [README](https://github.com/microsoft/HydraLab/gradle_plugin/[src/main/resources/template/gradle.properties](https://github.com/microsoft/HydraLab/gradle_plugin/README.md)) and template: [testSpec.yml](https://github.com/microsoft/HydraLab/gradle_plugin/template/testSpec.yml));
-  - Will be 
+  - Added optional param ymlConfigFile, params can now be configured through custom yaml file (see more in latest [README](https://github.com/microsoft/HydraLab/tree/main/gradle_plugin/README.md)) and template [testSpec.yml](https://github.com/microsoft/HydraLab/tree/main/gradle_plugin/template/testSpec.yml));
+  - Added optional param type(or triggerType), which was set in extraArgs before;
+  - Removed optional param extraArgs as it's equivalent to use param type directly;
+  - Notice: some params will be deprecated in later updates, current compatible names are as below (mapping from old to new):
+    - instrumentationArgs -> testRunArgs
+    - type -> triggerType
+    - tag -> artifactTag
+    - deviceTestCount -> testRound
 - **[STABLE]** 1.0.45
   - Fixed NPE issue occurred in 1.0.43;
 - 1.0.43
