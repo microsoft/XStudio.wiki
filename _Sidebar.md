@@ -10,6 +10,7 @@ User manual:
 
 Developer guideline:
   * [Dev Environment Setup](./Dev-Environment-Setup)
+  * [Technical Design](./Technical-Design)
   * [Integrate Hydra Lab test center with Microsoft AAD authentication service](./Integrate-Hydra-Lab-test-center-with-Microsoft-AAD-authentication-service)
   * [Upgrade the test agent service from center service](./Upgrade-the-test-agent-service-from-center-service)
 
