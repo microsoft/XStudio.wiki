@@ -1,6 +1,8 @@
+> General Guideline for Spring Boot app auth integration: - [Secure a Java web app using the Spring Boot Starter for Azure Active Directory.](https://docs.microsoft.com/en-us/azure/developer/java/spring-framework/configure-spring-boot-starter-java-app-with-azure-active-directory)
+
 # Scenario: Login account in the browser
-1. Add Microsoft authentication before accessing to Hydra Lab Pages from browser 
-2. Redirect to the original page before authentication 
+1. Add Microsoft authentication before accessing Hydra Lab Pages from the browser.
+2. Redirect to the original page before authentication.
 
 # Login Flow
 ![image](https://user-images.githubusercontent.com/26757995/174706968-738f91f3-68d5-4836-aec0-7114b0b935d9.png)
