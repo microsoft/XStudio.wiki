@@ -20,7 +20,7 @@ To learn how to build the code and run tests, follow the instructions in the [RE
 1. Install Java SDK [link](https://learn.microsoft.com/en-us/java/openjdk/download) (at least jdk 11, or skip this if you are using the IDEA provided JDK)
 2. Install Python 3.7+ [link](https://www.python.org/downloads/release/python-3810/)
 3. Install Android SDK [link](https://developer.android.com/studio)
-4. Install Node.js [link](https://nodejs.org/en/download/)
+4. Install Node.js [link](https://nodejs.org/en/download/), [Win-ARM64](https://unofficial-builds.nodejs.org/download/release/v16.17.1/)
 5. [Optional] Install Appium execute `npm install -g appium`
 6. [Optional] Install [WinAppdriver 1.2.1](https://github.com/microsoft/WinAppDriver/releases)
 7. [Optional] Install FFmpeg: Download ffmpeg-release-essentials.7z from [link](https://www.gyan.dev/ffmpeg/builds/), unzip and add bin folder into PATH
