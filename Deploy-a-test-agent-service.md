@@ -68,7 +68,9 @@ gradlew :agent:bootJar
 
 ![image](https://user-images.githubusercontent.com/26757995/212006511-73307f3d-deb4-4bab-8c34-314b378ae9b8.png)
 
-5. Modify application-sample.yml (a sample configuration is available here: [sample YAML config](https://github.com/microsoft/HydraLab/blob/main/agent/application-sample.yml))
+5. Download application.yml from portal (a sample configuration is available here: [sample YAML config](https://github.com/microsoft/HydraLab/blob/main/agent/application-sample.yml))
+
+![image](https://user-images.githubusercontent.com/26757995/220030872-4912770a-119e-4a20-830d-27ec7e8b05fa.png)
 
    - app.registry.server
      - The hostname + port of the center server. For instance, if it's running on a machine with the hostname of testagent.hydralab.com and servicing on port 9886, then this value should be "testagent.hydralab.com:9886".
@@ -81,7 +83,6 @@ gradlew :agent:bootJar
      -  Value 3 represents WINDOWS/MAC PC + n * iOS devices -> For iOS test agent.
    - management.metrics.export.prometheus.pushgateway.enabled (Optional; If true, will send metrics to our stability monitor. When an exception happens, we will receive emails.)
 
-![image](https://user-images.githubusercontent.com/26757995/174573634-63868e2c-690e-4435-997b-ae2c0b88c558.png)
 
 ## Start/Stop Hydra Lab Agent
 ### 1. Android or iOS agent
