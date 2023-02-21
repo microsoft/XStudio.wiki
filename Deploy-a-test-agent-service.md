@@ -113,6 +113,8 @@ gradlew :agent:bootJar
 
 2. Start agent directly: open cmd/powershell (admin); cd to the install folder; execute **restartAgent.bat** script
 
+If you want to keep your Windows test agent awake without locking itself over time, so as to run UI tests for Windows apps, consider leveraging the [PowerToy toolset - awake feature](https://github.com/microsoft/PowerToys/releases) | [Awake Utility](https://learn.microsoft.com/en-us/windows/powertoys/awake) to keep the Windows device active.
+
 ## Test Device Onboarding
 
 ### Android Phone
