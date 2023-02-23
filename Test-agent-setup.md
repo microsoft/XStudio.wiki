@@ -1,5 +1,7 @@
 > If you are a Microsoft FTE and want to onboard to the internal Hydra Lab testing service, please visit [our SharePoint site](https://microsoftapc.sharepoint.com/teams/MMXDocument/SitePages/Hydra-Lab-test-automation-service-onboarding-guideline.aspx) to learn more about the internal Hydra Lab service instance.
 
+If you don't know what is a test agent, visit [Glossary](./Glossary) to learn common concepts in the Hydra Lab project.
+
 # Agent machine environment setup guideline
 
 Depending on your auto-testing demands and device status, there are several types of Hydra Lab test agent you can set up, so please choose the right agent setup instructions according to your requirements:
