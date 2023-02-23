@@ -9,8 +9,6 @@ You can try the **installer-Android.ps1** script to set up a new Windows agent f
 2. Install tidevice: pip3 install -U "tidevice[openssl]"
 3. We also provide a script named as **installer-iOS.ps1** for iOS-Windows agent. [installer.zip](https://github.com/microsoft/HydraLab/releases/latest/download/Hydra_Agent_Installer_Windows.zip)
 
-
-
 # Setup Hydra Lab Agent on Windows(X86/X64)
 1. Register an agent in **Hydra Lab Center** WebSite. (Please contact hydra_lab_support@microsoft.com if you are Microsoft FTE and want to use the MS internal network)
 
