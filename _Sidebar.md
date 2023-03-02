@@ -2,7 +2,7 @@ Introduction:
   * [Introduction](./Home)
 
 User manual:
-  * [One Liner Agent Setup](./One-Liner-Agent-Setup-for-Android-device)
+  * [One-Line-Installer Agent Setup](./One-Liner-Agent-Setup-for-Android-device)
   * [Deploy a test agent service](./Deploy-a-test-agent-service)
   * [Trigger a test task run in the Hydra Lab test service](./Trigger-a-test-task-run-in-the-Hydra-Lab-test-service)
   * [Create an Appium UI Test Automation Project](./Create-an-Appium-UI-Test-Automation-Project)
