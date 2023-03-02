@@ -1,5 +1,3 @@
-# One Liner Setup Android devices Agent on Windows
-
 ## 1. Create HydraLab folder
 Open **Powershell** in your Windows, execute following instruments.  
 `cd C:\`  
