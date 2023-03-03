@@ -9,4 +9,4 @@ Go to Center portal, select **Authentication**, click **Add Agent** to create yo
 Download Configuration file into folder `C:\HydraLab\application.yml`
 ![image](https://user-images.githubusercontent.com/43837899/222375094-8af7884f-160b-4264-a4a6-9d75ef3f4574.png)
 ## 3. Back to Powershell and input following instrument.
-`Set-ExecutionPolicy RemoteSigned -Scope CurrentUser; Invoke-WebRequest -Uri "https://raw.githubusercontent.com/microsoft/HydraLab/user/jiaxiangzou/OneLineInstallerForWindows/agent/one-line-installer-windows.ps1" -OutFile ./HydraLabInstaller.ps1; powershell ./HydraLabInstaller.ps1`
+`Set-ExecutionPolicy RemoteSigned -Scope CurrentUser; Invoke-WebRequest -Uri "https://raw.githubusercontent.com/microsoft/HydraLab/master/agent/one-line-installer-windows.ps1" -OutFile ./HydraLabInstaller.ps1; powershell ./HydraLabInstaller.ps1`
