@@ -1,8 +1,12 @@
 ## 1. Create HydraLab folder
-Open **Powershell** in your Windows, execute following instruments.  
-`cd C:\`  
-`mkdir HydraLab`  
-`cd HydraLab`
+Open **Powershell** in your Windows, execute following instruments.
+
+```powershell
+cd C:\
+mkdir HydraLab  
+cd HydraLab
+```
+
 ## 2. Get Agent Configuration file
 Go to Center portal, select **Authentication**, click **Add Agent** to create your Agent.
 ![image](https://user-images.githubusercontent.com/43837899/222374099-31a2ab72-14cf-430c-9c4e-e65de1cced97.png)
