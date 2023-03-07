@@ -86,7 +86,9 @@ For Example:
 
 # Customize command 
 The commands can be configured in application.yml.
-1. type: command type. Only support ADB shell command now.
+1. type: command type.
+> * ADBShell: Running ADB shell command on the Android test device.
+> * AgentShell: Running Powershell command on Windows agent and sh command on the Mac agent.
 2. when: setUp or tearDown. Used to specify the execute timing.
 3. suite-class-matcher: Regular expression. Used to match the suite class of test task.
 4. inline: Command script. Will be executed line-by-line on target device.
