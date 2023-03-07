@@ -93,6 +93,9 @@ The commands can be configured in application.yml.
 
 For example,
 ```
+#  Available Hydra Lab Variables In Script:
+#  $HydraLab_TestResultFolderPath: The full path of the test result folder
+#  $HydraLab_deviceUdid: The UDID of mobile device. (For Android, it will be equal to the serial number)
 app:
   device-script:
     commands:
@@ -108,5 +111,15 @@ app:
         suite-class-matcher: '.*'
         inline: |
           rm -rf /sdcard/Movies/testfile2
+      - type: AgentShell
+        when: setUp
+        suite-class-matcher: '.*test.*'
+        inline: |
+          python save_data_to_file.py "$HydraLab_TestResultFolderPath/$HydraLab_deviceUdid"
+      - type: AgentShell
+        when: tearDown
+        suite-class-matcher: 'com.microsoft.test'
+        inline: |
+          rm -rf "$HydraLab_TestResultFolderPath/$HydraLab_deviceUdid"
 ```
 
