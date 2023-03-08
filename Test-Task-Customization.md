@@ -32,7 +32,7 @@ When trigger a test task, you can set up the permissions needed to be grant befo
 ![image](https://user-images.githubusercontent.com/26757995/217740710-5606b321-ab35-41fc-9175-285941cce76a.png)
 
 
-# Test Lifecycle Actions on Test Devices
+# Test Lifecycle Action Customization
 
 Hydra Lab now allows for 2 levels of test lifecycle action customization: task-level customization through RESTful API JSON, and agent-level customization through an agent configuration file (change requires agent service restart to take effect). The task level has limited capabilities according to the current design.
 
