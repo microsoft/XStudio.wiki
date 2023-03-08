@@ -1,8 +1,8 @@
-# Upload Attachments
+# Add Attachments in a Test Task
 
-In the **Runner** page, you can upload attachments to a package set. 
+On the **Runner** page, you can add attachments in a package set. 
 
-### File Type
+### Supported File Type
 
 |Name| Desc| 
 |--|--|
@@ -32,9 +32,13 @@ When trigger a test task, you can set up the permissions needed to be grant befo
 ![image](https://user-images.githubusercontent.com/26757995/217740710-5606b321-ab35-41fc-9175-285941cce76a.png)
 
 
-# Device Action
+# Test Lifecycle Actions on Test Devices
 
-In the RESTful API, a test task is described thru the TestTaskSpec object, where you can specify the device actions for each test run in the following structure:
+Hydra Lab now allows for 2 levels of test lifecycle action customization: task-level customization through RESTful API JSON, and agent-level customization through an agent configuration file (change requires agent service restart to take effect). The task level has limited capabilities according to the current design.
+
+## Task-level customization
+
+In the RESTful API, a test task is described as the TestTaskSpec object, where you can specify the device actions for each test run in the following structure:
 ![TestSpecDesign](https://github.com/microsoft/HydraLab/raw/main/docs/images/UML/test_task_spec_design.png)
 
 When triggering a test task, you can customize some actions to set up the devices at different lifecycle stages.
@@ -84,7 +88,8 @@ For Example:
 ```
 1. filePathOnDevice: It can be the path of folder like **/sdcard/Movies/testfile/**, also can be the path of file like **/sdcard/Movies/testfile/aa.log**
 
-# Customize command 
+## Agent-level customization: shell command support
+
 The commands can be configured in application.yml.
 1. type: command type.
 > * ADBShell: Running ADB shell command on the Android test device.
