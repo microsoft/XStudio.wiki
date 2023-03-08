@@ -1,8 +1,11 @@
 ## Hydra Lab 
 
 ## Gradle Plugin
+- 1.1.2
+  - Support performance test (see more in template [testSpec.yml](https://github.com/microsoft/HydraLab/tree/main/gradle_plugin/template/testSpec.yml));
+    - Added optional param inspectionStrategies in the yaml config file, and optional param inspectionStrategiesStr as command/gradle.properties input;
 - 1.1.1
-  - Fix validation check of optional file params;
+  - Fixed validation check of optional file params;
 - 1.1.0
   - Added optional param ymlConfigFile, params can now be configured through custom YAML file (see more in latest [README](https://github.com/microsoft/HydraLab/tree/main/gradle_plugin/README.md) and template [testSpec.yml](https://github.com/microsoft/HydraLab/tree/main/gradle_plugin/template/testSpec.yml));
   - Added optional param type(or triggerType), which was set in extraArgs before;
