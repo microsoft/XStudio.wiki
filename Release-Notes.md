@@ -2,9 +2,9 @@
 
 ## Gradle Plugin
 - 1.1.2
-  - Support performance test (see more in template [testSpec.yml](https://github.com/microsoft/HydraLab/tree/main/gradle_plugin/template/testSpec.yml));
-    - Added optional param inspectionStrategies in the yaml config file;
-    - Added optional param inspectionStrategiesStr as command/gradle.properties input;
+  - Support performance test;
+    - Added optional param inspectionStrategies in the yaml config file (see more in template [testSpec.yml](https://github.com/microsoft/HydraLab/tree/main/gradle_plugin/template/testSpec.yml));
+    - Added optional param inspectionStrategiesStr as command/gradle.properties input (see more in template [gradle.properties](https://github.com/microsoft/HydraLab/tree/main/gradle_plugin/template/gradle.properties));
 - 1.1.1
   - Fixed validation check of optional file params;
 - 1.1.0
