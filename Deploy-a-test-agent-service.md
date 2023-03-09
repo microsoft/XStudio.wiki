@@ -136,3 +136,11 @@ You can also add the app to the battery save mode whitelist to secure the record
 ### iPhone
 
 After connecting the iPhone and PC with a USB wire, you need to [Choose "trust the computer"](https://support.apple.com/en-us/HT202778#:~:text=Change%20your%20settings%20for%20trusted%20computers&text=Go%20to%20Settings%20%3E%20General%20%3E%20Transfer,whether%20you%20trust%20that%20computer.) on the phone. And then you need to install the [WebDriverAgent(WDA)](https://github.com/facebookarchive/WebDriverAgent) on the phone, which is the same one used in [Appium iOS testing](https://github.com/appium/ruby_lib/blob/2adbb0e03e55f57f0c4001d1577d1577dfd63ae2/docs/ios_xcuitest.md#xcuitest). We offer internal support for this integration within Microsoft. Please contact Nathan or Millard to get the internal integration wiki.
+
+## Performance Testing
+
+### For battery testing on Windows, the following 2 prerequisites is required
+
+1. Requires a Windows device with a battery, such as a laptop.
+2. Need to disable UAC popup manually since the elevated privileges is required which would blocking the performance testing.
+![image](https://user-images.githubusercontent.com/10386842/223952789-054687a9-4432-4547-acf2-7f77dad67bf8.png)
