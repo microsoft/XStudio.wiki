@@ -142,5 +142,5 @@ After connecting the iPhone and PC with a USB wire, you need to [Choose "trust t
 ### For battery testing on Windows, the following 2 prerequisites is required
 
 1. Requires a Windows device with a battery, such as a laptop.
-2. Need to disable UAC popup manually since the elevated privileges is required which would blocking the performance testing.
+2. Need to disable UAC popup manually since the elevated privileges is required which would blocking the performance testing.  
 ![image](https://user-images.githubusercontent.com/10386842/223952789-054687a9-4432-4547-acf2-7f77dad67bf8.png)
