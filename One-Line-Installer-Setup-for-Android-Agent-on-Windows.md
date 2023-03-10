@@ -19,3 +19,6 @@ cd HydraLab
 ```powershell
 Set-ExecutionPolicy RemoteSigned -Scope CurrentUser; Invoke-WebRequest -Uri "https://raw.githubusercontent.com/microsoft/HydraLab/master/agent/one-line-installer-windows.ps1" -OutFile ./HydraLabInstaller.ps1; powershell ./HydraLabInstaller.ps1
 ```
+
+## 4. **IMPORTANT NOTE**
+  
