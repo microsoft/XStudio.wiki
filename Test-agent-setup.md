@@ -21,7 +21,7 @@ Depending on your auto-testing demands and device status, there are several type
 
 You need to download the `application.yml` which contains your agent identity token and put it under the same folder with `agent.jar` as the application configuration. Please navigate to the below page in your center portal, create a new agent, and follow the steps to download the `application.yml` that belongs to your agent.
 
-![Create a new agent under the Auth page](https://user-images.githubusercontent.com/26757995/174573510-205ba43a-bacd-4f33-91bb-db8019c90eb8.png)
+![Create a new agent under the Auth page](https://user-images.githubusercontent.com/8344245/224963548-60629f39-87dd-4048-892f-b99e3fc480ee.png)
 
 ![Click this button to download your configuration](https://user-images.githubusercontent.com/8344245/224962212-4838972a-eb6d-4a0c-9f57-2960a2169ffc.png)
 
