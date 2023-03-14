@@ -14,6 +14,7 @@ cd HydraLab
  - Download the Configuration file into folder `C:\HydraLab\application.yml`  
   
  ![image](https://user-images.githubusercontent.com/43837899/223049681-81b3de48-81c9-4d29-aa13-b7b6c60f6546.png)
+ ![image](https://user-images.githubusercontent.com/43837899/224891086-9fab260e-33ea-42a2-8e59-635d9264801a.png)
 
 ## 3. Back to Powershell and input the following instrument.
 ```powershell
