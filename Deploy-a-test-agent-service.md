@@ -1,5 +1,7 @@
 > If you are a Microsoft FTE and want to onboard to the internal Hydra Lab testing service, please visit [our SharePoint site](https://microsoftapc.sharepoint.com/teams/MMXDocument/SitePages/Hydra-Lab-test-automation-service-onboarding-guideline.aspx) to learn more about the internal service instance.
 
+**We are deprecating this wiki and revamp it in [Test-agent-setup](https://github.com/microsoft/HydraLab/wiki/Test-agent-setup)**
+
 ## Set Up Your PC Environment 
 ### For Android Agent
 
