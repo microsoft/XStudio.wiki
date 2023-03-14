@@ -5,7 +5,7 @@ Download the `application.yml` following the [Guideline: Download the agent conf
 **Step 2:**
 
 Run installer.sh: Unzip this [Hydra_Agent_Installer_Mac.zip](https://github.com/microsoft/HydraLab/releases/latest/download/Hydra_Agent_Installer_Mac.zip)
-, copy the `application.yml` to the uncompressed folder, and run the `installer.sh` script:
+, copy the `application.yml` to the uncompressed folder, and run the `installer.sh`:
 ```bash
 chmod 755 installer.sh
 ./installer.sh
