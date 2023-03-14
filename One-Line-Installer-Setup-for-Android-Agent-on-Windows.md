@@ -21,4 +21,4 @@ Set-ExecutionPolicy RemoteSigned -Scope CurrentUser; Invoke-WebRequest -Uri "htt
 ```
 
 ## 4. **IMPORTANT NOTE**
-  
+  - There will be an Android Agreement pop-up window, and enter 'Y' to continue.
