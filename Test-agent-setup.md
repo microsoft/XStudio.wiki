@@ -21,7 +21,7 @@ Depending on your auto-testing demands and device status, there are several type
 
 ## Download the agent configuration
 
-You need to download the `application.yml` which contains your **agent identity token** and put it under the same folder with `agent.jar` as the additional application configuration. And in this YAML file, you can also customize your agent test lifecycle according to [this wiki](https://github.com/microsoft/HydraLab/wiki/Test-Task-Customization#test-lifecycle-action-customization). Please navigate to the below page in your center portal, create a new agent, and follow the steps illustrated by the screenshots to download the `application.yml` that belongs to your agent.
+You need to download the `application.yml` which contains your **agent identity token** and put it under the same folder with `agent.jar` as the additional application configuration. And in this YAML file, you can also customize your agent test lifecycle according to [this wiki](https://github.com/microsoft/HydraLab/wiki/Test-Task-Customization#test-lifecycle-action-customization). Please **navigate to the below page** in your center portal, **create a new agent**, and **follow the steps illustrated by the screenshots** to download the `application.yml` that belongs to your agent.
 
 ![Create a new agent under the Auth page](https://user-images.githubusercontent.com/8344245/224963548-60629f39-87dd-4048-892f-b99e3fc480ee.png)
 
