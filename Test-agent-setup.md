@@ -17,7 +17,7 @@ Depending on your auto-testing demands and device status, there are several type
 | Linux | Appium | WIP |
 | Windows(ARM64) | Appium Cross Device E2E Test | [Link](./Test-agent-setup-on-Windows-ARM) |
 
-## Common Dependencies
+## Download the agent configuration
 
 You need to download the `application.yml` which contains your agent identity token and put it under the same folder with `agent.jar` as the application configuration. Please navigate to the below page in your center portal, create a new agent, and follow the steps to download the `application.yml` that belongs to your agent.
 
@@ -26,5 +26,6 @@ You need to download the `application.yml` which contains your agent identity to
 ![Click this button to download your configuration](https://user-images.githubusercontent.com/8344245/224962212-4838972a-eb6d-4a0c-9f57-2960a2169ffc.png)
 
 
+## Common Dependencies as a MUST HAVE
+
 - JDK (11 and above).
-- FFMPEG.
