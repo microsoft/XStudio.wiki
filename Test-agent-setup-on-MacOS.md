@@ -15,7 +15,7 @@ chmod 755 installer.sh
 
 **Other references:**
 - [Running a JAR file as a background service in MAC OS](https://stackoverflow.com/questions/59746924/running-a-jar-file-as-a-background-service-in-mac-os)
-- installer.sh details: [installer.sh](https://github.com/microsoft/HydraLab/blob/main/agent/agent_installer/MacOS/iOS/installer.sh), The shell will automatically:
+- installer.sh details: [installer.sh](https://github.com/microsoft/HydraLab/blob/main/agent/agent_installer/MacOS/iOS/installer.sh), the shell will automatically:
     - Install dependencies like appium, Node.JS, OpenJDK11, AndroidSDK, supervisor, etc., leveraging the brew package manager. 
     - Copy the files to `$userHome/Library/Server/HydraLab`. 
     - And register the `java -jar agent.jar` as a MacOS supervisor service, and then start it.
