@@ -29,6 +29,7 @@ The following are fundamental:
 1. Install [JDK/JRE](https://www.oracle.com/kr/java/technologies/javase-downloads.html) (at least JDK 11)
 2. Install [Android SDK](https://developer.android.com/studio)
 3. Install FFmpeg: Download [ffmpeg-release-essentials.7z](https://www.gyan.dev/ffmpeg/builds/), unzip and add bin folder into PATH
+4. Install the command line tool by ```xcode-select --install```
 
 The following are required for the Appium test runner:
 1. Install [Node.js](https://nodejs.org/en/download/)
