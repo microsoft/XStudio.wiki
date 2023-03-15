@@ -12,6 +12,10 @@ chmod 755 installer.sh
 ```
 
 *Note: To restart the service, run the `restartAgent.sh` script in the same folder.*
+```bash
+chmod 755 restartAgent.sh
+./restartAgent.sh
+```
 
 **Other references:**
 
