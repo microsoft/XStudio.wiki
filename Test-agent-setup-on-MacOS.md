@@ -11,6 +11,10 @@ chmod 755 installer.sh
 ./installer.sh
 ```
 
+And after the install finished, you should be able to see the agent service running and registered to your Hydra Lab center service.
+
+--------------------------------------------------
+
 *Note: To restart the service, run the `restartAgent.sh` script in the same folder.*
 ```bash
 chmod 755 restartAgent.sh
