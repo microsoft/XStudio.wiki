@@ -15,7 +15,7 @@ And after the install finished, you should be able to see the agent service runn
 
 --------------------------------------------------
 
-*Note: To restart the service, run the `restartAgent.sh` script in the same folder.*
+> *Note: To restart the service, run the `restartAgent.sh` script in the same folder.*
 ```bash
 chmod 755 restartAgent.sh
 ./restartAgent.sh
