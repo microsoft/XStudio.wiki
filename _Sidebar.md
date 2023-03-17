@@ -2,7 +2,6 @@ Introduction:
   * [Introduction](./Home)
 
 User manual:
-  * [Get Azure Blob Storage Connection String](./Get-Azure-Blob-Storage-Connection-String)
   * [One-Line-Installer Agent Setup](./One-Line-Installer-Setup-for-Android-Agent-on-Windows)
   * [Deploy a test agent service](./Deploy-a-test-agent-service)
   * [Trigger a test task run in the Hydra Lab test service](./Trigger-a-test-task-run-in-the-Hydra-Lab-test-service)
