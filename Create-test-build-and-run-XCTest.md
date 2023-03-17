@@ -10,7 +10,7 @@ Xcode places compiled iOS artifacts in a Derived Data directory, including any t
 
 <img width="534" alt="image" src="https://user-images.githubusercontent.com/26133021/225842052-13de3f72-df3f-44f0-9b2a-9eb2dade13a2.png">
 
-# Step 2: Build a generic test file
+## Step 2: Build a generic test file
 
 Hydra Lab runs unit tests and UI tests using the [XCTest](https://developer.apple.com/documentation/xctest) framework. To run your app's XCTests on Hydra Lab devices, build it for testing on a Generic iOS Device:
 
@@ -19,7 +19,7 @@ Hydra Lab runs unit tests and UI tests using the [XCTest](https://developer.appl
 
 <img width="395" alt="image" src="https://user-images.githubusercontent.com/26133021/225842309-a82cf84d-9fd2-497a-b968-3f4876fe89d1.png">
 
-# Step 3: Package your app for uploading
+## Step 3: Package your app for uploading
 
 Finally, build and package your test for upload to Hydra Lab by compressing the test files you built into a .zip file.
 
@@ -44,7 +44,7 @@ You can also package up your test by compressing the test files manually, be sur
 <img width="493" alt="image" src="https://user-images.githubusercontent.com/26133021/225845774-d00b09d6-e5d0-4e85-acea-fc784779473a.png">
 
 
-# Step 4. (Optional) Run your test locally
+## Step 4. (Optional) Run your test locally
 
 Before running your test with Hydra Lab, you can run it locally with a USB-connected device to quality check its behavior:
 
@@ -54,7 +54,7 @@ xcodebuild test-without-building \
     -destination id=your-phone-id
 ```
 
-# Step 5. Upload your zip file to Hydra Lab
+## Step 5. Upload your zip file to Hydra Lab
 
 After you successfully extract the zip file, it's time to submit it to Hydra Lab.
 
@@ -63,7 +63,7 @@ After you successfully extract the zip file, it's time to submit it to Hydra Lab
 
 You should see your package (this may take some time if your zip is relatively large) displayed on the table.
 
-# Step 6. Trigger the XCTest
+## Step 6. Trigger the XCTest
 
 1. Select Runner from the left panel
 2. Find the zip package you just uploaded in the table
