@@ -1,7 +1,7 @@
 ## 1. Clone repo code
 
 
-## 2. In root folder, run the following commands to build center and agent modules and generate jar packages:
+## 2. In root folder or your IDE, run the following commands to build center and agent modules and generate jar packages:
 ```
 .\gradlew :center:bootJar
 ```
