@@ -1,6 +1,8 @@
 ## Hydra Lab 
 
 ## Gradle Plugin
+- 1.1.4
+  - Remove support of Azure DevOps log command for adding build tags, as it's of no use now.
 - 1.1.2
   - Support performance test;
     - Added optional param inspectionStrategies in the yaml config file (see more in template [testSpec.yml](https://github.com/microsoft/HydraLab/tree/main/gradle_plugin/template/testSpec.yml));
