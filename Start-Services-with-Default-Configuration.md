@@ -1,4 +1,11 @@
-## 1. Build center and agent modules to generate jar packages with gradle command: bootJar.
+## 1. Clone repo code.
+
+
+## 2. In root folder, run the following commands to build center and agent modules and generate jar packages:
+```
+.\gradlew :center:bootJar
+.\gradlew :agent:bootJar
+```
 
 
 ## 2. Start center.jar
