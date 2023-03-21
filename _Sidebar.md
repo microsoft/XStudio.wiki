@@ -2,7 +2,6 @@ Introduction:
   * [Introduction](./Home)
 
 User manual:
-  * [Start Services with Default Configuration](./Start-Services-with-Default-Configuration)
   * [One-Line-Installer Agent Setup](./One-Line-Installer-Setup-for-Android-Agent-on-Windows)
   * [Deploy a test agent service](./Deploy-a-test-agent-service)
   * [Trigger a test task run in the Hydra Lab test service](./Trigger-a-test-task-run-in-the-Hydra-Lab-test-service)
@@ -12,6 +11,7 @@ User manual:
   * [FAQ](./FAQ)
 
 Developer guideline:
+  * [Start Services with Default Configuration](./Start-Services-with-Default-Configuration)
   * [Dev Environment Setup](./Dev-Environment-Setup)
   * [Technical Design](./Technical-Design)
   * [Integrate Hydra Lab test center with Microsoft AAD authentication service](./Integrate-Hydra-Lab-test-center-with-Microsoft-AAD-authentication-service)
