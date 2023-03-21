@@ -13,7 +13,7 @@
 ## 2. Start center.jar
 Run the following command under the parent folder of center.jar:
 ```
-java -jar center.jar --app.storage.type=LOCAL
+java -jar center.jar
 ```
 - If you want to enable other storage types, specify the value of app.storage.type with other corresponding variables for the selected storage service:
   - app.storage.type: AZURE
