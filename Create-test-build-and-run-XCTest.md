@@ -72,4 +72,8 @@ You should see your package (this may take some time if your zip is relatively l
 
 The result will be displayed in the task panel.
 
+## Also see
+
+* [Testing in Xcode](https://developer.apple.com/videos/play/wwdc2019/413/)
+
 
