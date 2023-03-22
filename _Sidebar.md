@@ -6,7 +6,7 @@ User manual:
   * [Deploy a test agent service](./Deploy-a-test-agent-service)
   * [Trigger a test task run in the Hydra Lab test service](./Trigger-a-test-task-run-in-the-Hydra-Lab-test-service)
   * [Create an Appium UI Test Automation Project](./Create-an-Appium-UI-Test-Automation-Project)
-  * [Create test build for XCTest](./Create-test-build-for-XCTest)
+  * [Create test build and run XCTest](./Create-test-build-and-run-XCTest)
   * [Test Task Customization](./Test-Task-Customization)
   * [FAQ](./FAQ)
 
