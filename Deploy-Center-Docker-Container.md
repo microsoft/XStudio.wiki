@@ -14,7 +14,7 @@ Notice:
 
 
 ## 2. Center image startup
-docker run [--env-file ${PATH_TO_YOUR_ENV_FILE}] ghcr.io/microsoft/hydra-lab-center:latest
+docker run -p "$(YOUR_PORT)":80 [--env-file "${PATH_TO_YOUR_ENV_FILE}"] ghcr.io/microsoft/hydra-lab-center:latest
 
 
 ## See also
