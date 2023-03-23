@@ -19,7 +19,7 @@ docker run [--env-file ${PATH_TO_YOUR_ENV_FILE}] ghcr.io/microsoft/hydra-lab-cen
 
 ## See also
 For connection from Agent to Center:
-- If you are using Agent docker, see: [Agent docker startup]() (TODO)
+- If you are using Agent docker, see: [Agent docker startup](https://github.com/microsoft/HydraLab/wiki/Deploy-Agent-Docker-Container)
 - If you are using Agent.jar, see: [Agent jar package startup](https://github.com/microsoft/HydraLab/wiki/Start-Services-with-Default-Configuration/_edit#3-get-the-agent-configuration-file)
 
 
