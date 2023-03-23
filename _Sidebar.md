@@ -2,7 +2,7 @@ Introduction:
   * [Introduction](./Home)
 
 User manual:
-  * [Deploy Center Docker Container](./Run-Center-Docker-Image)
+  * [Deploy Center Docker Container](./Deploy-Center-Docker-Container)
   * [One-Line-Installer Agent Setup](./One-Line-Installer-Setup-for-Android-Agent-on-Windows)
   * [Deploy a test agent service](./Deploy-a-test-agent-service)
   * [Trigger a test task run in the Hydra Lab test service](./Trigger-a-test-task-run-in-the-Hydra-Lab-test-service)
