@@ -21,7 +21,3 @@ docker run -p "$(YOUR_PORT)":80 [--env-file "${PATH_TO_YOUR_ENV_FILE}"] ghcr.io/
 For connection from Agent to Center:
 - If you are using Agent docker, see: [Agent docker startup](https://github.com/microsoft/HydraLab/wiki/Deploy-Agent-Docker-Container)
 - If you are using Agent.jar, see: [Agent jar package startup](https://github.com/microsoft/HydraLab/wiki/Start-Services-with-Default-Configuration/_edit#3-get-the-agent-configuration-file)
-
-
-### 5.1. Change app.registry.server to [IP]:[port] other than localhost (Docker cannot map localhost to the correct host)
-### 5.2. Agent image startup: follow the README here:
