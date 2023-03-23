@@ -9,7 +9,7 @@ KEY2=VALUE2
 See the [application.yml](https://github.com/microsoft/HydraLab/blob/main/center/src/main/resources/application.yml) for available env variables (in form of ${XXX_YYY}).
 
 Notice:
-- If the connected agent is started within docker, the env variable LOCAL_STORAGE_ENDPOINT (by default http://localhost:9886) for Center should be changed to the IP (public/private based on usage) of Center instance.
+- If the connected agent is started within docker, the env variable LOCAL_STORAGE_ENDPOINT (by default http://localhost:9886) for Center should be changed to "host.docker.internal" or the IP (public/private based on usage) of Center instance.
 - If the connected agent is started using jar package, no env variable is required to be set.
 
 
