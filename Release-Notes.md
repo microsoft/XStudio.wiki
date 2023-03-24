@@ -1,6 +1,8 @@
 ## Hydra Lab 
 
 ## Gradle Plugin
+- 1.1.5
+  - Fix log typo which may lead to misunderstanding of input params.
 - 1.1.4
   - Remove support of Azure DevOps log command for adding build tags, as it's of no use now.
 - 1.1.2
