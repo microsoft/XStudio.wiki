@@ -4,6 +4,7 @@ Introduction:
 User manual:
   * [Deploy Center Docker Container](./Deploy-Center-Docker-Container)
   * [Deploy Agent Docker Container](./Deploy-Agent-Docker-Container)
+  * [Test agent setup](./Test-agent-setup)
   * [One-Line-Installer Agent Setup](./One-Line-Installer-Setup-for-Android-Agent-on-Windows)
   * [Deploy a test agent service](./Deploy-a-test-agent-service)
   * [Trigger a test task run in the Hydra Lab test service](./Trigger-a-test-task-run-in-the-Hydra-Lab-test-service)
