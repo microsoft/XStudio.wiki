@@ -11,7 +11,7 @@
       inputs:
         gradleWrapperFile: 'UIAutomation/gradlew'
         workingDirectory: 'UIAutomation'
-        tasks: 'requestHydraLabTest -PappApkPath=$(build.artifactstagingdirectory) -PtestApkPath=$(build.artifactstagingdirectory)\testApk -PbuildFlavor=$(flavor)$(ltwFlavor) -PtestSuiteName=$(testSuiteName) -PqueueTimeOutSeconds=$(testQueueTimeOut) -PrunTimeOutSeconds=$(testRunTimeOut) -PdeviceIdentifier=$(Android.Device.Identifier) -PgroupTestType=$(groupTestType) -PextraArgs="type=$(Build.Reason),buildId=$(Build.BuildId)" -PreportAudience=TestLabOwner -PauthToken=$(authToken) -PpkgName=$(pkgName) -PtestPkgName=$(testPkgName)'
+        tasks: 'requestHydraLabTest -PappPath=$(build.artifactstagingdirectory) -PtestAppPath=$(build.artifactstagingdirectory)\testApk -PtestSuiteName=$(testSuiteName) -PqueueTimeOutSeconds=$(testQueueTimeOut) -PrunTimeOutSeconds=$(testRunTimeOut) -PdeviceIdentifier=$(Android.Device.Identifier) -PgroupTestType=$(groupTestType) -PextraArgs="type=$(Build.Reason),buildId=$(Build.BuildId)" -PreportAudience=TestLabOwner -PauthToken=$(authToken) -PpkgName=$(pkgName) -PtestPkgName=$(testPkgName)'
         publishJUnitResults: false
    ```
 > By default the `runTimeOutSeconds` is set to 45*60 (45min) if not provided. So if you expect to have a longer test run please update the value of it.
@@ -21,10 +21,10 @@
 3. PublishTestResults task for publishing test result to tests tab in pipeline result page.  
    ```
     - task: PublishTestResults@2
-      displayName: 'Publish Test Results build/outputs/androidTest-results/connected/flavors/$(flavor)$(ltwFlavor)/TEST-*.xml'
+      displayName: 'Publish Test Results $(build.sourcesdirectory)/${PATH_TO_YOUR_SUBMODULE_ROOT_WITH_PLUGIN}/build/testResult/**/hydra_result_*.xml'
       inputs:
-        testResultsFiles: 'UIAutomation/build/outputs/androidTest-results/connected/flavors/$(flavor)$(ltwFlavor)/TEST-*.xml'
-        testRunTitle: 'YPC-Test-Result'
+        testResultsFiles: '$(build.sourcesdirectory)/${PATH_TO_YOUR_SUBMODULE_ROOT_WITH_PLUGIN}/build/testResult/**/hydra_result_*.xml'
+        testRunTitle: 'Test-Result'
         failTaskOnFailedTests: true
    ```
     The "authToken" in the parameter list of pipeline can be found on the HydraLab Portal: 
