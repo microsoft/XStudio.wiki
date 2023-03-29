@@ -14,6 +14,8 @@
         tasks: 'requestHydraLabTest -PappPath=$(build.artifactstagingdirectory) -PtestAppPath=$(build.artifactstagingdirectory)\testApk -PtestSuiteName=$(testSuiteName) -PqueueTimeOutSeconds=$(testQueueTimeOut) -PrunTimeOutSeconds=$(testRunTimeOut) -PdeviceIdentifier=$(Android.Device.Identifier) -PgroupTestType=$(groupTestType) -PextraArgs="type=$(Build.Reason),buildId=$(Build.BuildId)" -PreportAudience=TestLabOwner -PauthToken=$(authToken) -PpkgName=$(pkgName) -PtestPkgName=$(testPkgName)'
         publishJUnitResults: false
    ```
+> If you would like to enable check for test failure within the task, set **publishJUnitResults** to true, and the task will fail if there's any test failure.
+
 > By default the `runTimeOutSeconds` is set to 45*60 (45min) if not provided. So if you expect to have a longer test run please update the value of it.
 
 ![Config test run timeout in WebUI](https://user-images.githubusercontent.com/8344245/220328658-ac58b0e3-6221-4eaf-95b3-1663574e11cb.png)
