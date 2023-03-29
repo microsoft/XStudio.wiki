@@ -1,6 +1,8 @@
 ## Hydra Lab 
 
 ## Gradle Plugin
+- 1.1.6:
+  - Add optional param "enableFailingTask" as flag to enable/disable failing the task by throwing exception when test failed;
 - 1.1.5
   - Fix log typo which may lead to misunderstanding of input params.
 - 1.1.4
