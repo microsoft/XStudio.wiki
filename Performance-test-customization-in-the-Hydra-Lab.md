@@ -69,7 +69,7 @@ testSpec:
      publishJUnitResults: false
 ```
 
-# Performance test result
+# Performance test results
 ### View performance test report
 ![image](https://user-images.githubusercontent.com/30514480/231382503-10c29d50-6b85-4327-81c0-a1e69eba38da.png)
 ### View performance test history report
