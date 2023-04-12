@@ -6,7 +6,7 @@
 |TEST_SCHEDULE| Inspect the performance data every fixed time |
 |TEST_LIFECYCLE| Inspect the performance data at the life cycle of the test run (Such as `test run start`, `test run finish`...) |
 ### Performance inspector type
-The performance inspector type defines what performance data is going to be inspected
+The performance inspector type defines what performance data is going to be inspected.
 
 |Name| Desc| 
 |--|--|
