@@ -72,7 +72,7 @@ testSpec:
 # Performance test result
 ### View performance test report
 ![image](https://user-images.githubusercontent.com/30514480/231382503-10c29d50-6b85-4327-81c0-a1e69eba38da.png)
-### View performance history report
+### View performance test history report
 ![image](https://user-images.githubusercontent.com/30514480/231380687-7f7297cb-e24c-4020-890b-e44bff2dc2ba.png)
 ### Performance raw result files
 The raw result files can be download via the artificats of the ADO pipeline
