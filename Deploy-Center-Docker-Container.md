@@ -14,12 +14,10 @@ Notice:
 
 
 ## 2. Center image startup
-docker run -p 9886:9886 [--env-file "${PATH_TO_YOUR_ENV_FILE}"] ghcr.io/microsoft/hydra-lab-center:latest
+docker run -p "$(YOUR_PORT)":9886 [--env-file "${PATH_TO_YOUR_ENV_FILE}"] ghcr.io/microsoft/hydra-lab-center:latest
 
 Notice: 
-`
-When Center docker image is using local storage (STORAGE_TYPE=LOCAL), port mapping in the docker run command should be "-p 9886:9886", otherwise agent will visit an illegal storage server.
-`
+- When Center docker image is using local storage (i.e. env variable STORAGE_TYPE=LOCAL), the env variable LOCAL_STORAGE_ENDPOINT in [application.yml](https://github.com/microsoft/HydraLab/blob/main/center/src/main/resources/application.yml) needs to be changed according to the value of "$(YOUR_PORT)".
 
 
 ## See also
