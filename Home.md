@@ -23,6 +23,25 @@ In short, any dev team can leverage this and quickly (within 1 week) set up a te
 
 ![Tech Architecture](https://github.com/microsoft/HydraLab/blob/main/docs/images/technical_architecture.png)
 
+Test runner relation design:
+
+```mermaid
+classDiagram
+interface TestRunningCallback
+
+AppiumRunner --|> TestRunner
+EspressoRunner --|> TestRunner
+AdbMonkeyRunner --|> TestRunner
+T2CRunner --|> AppiumRunner
+SmartRunner --|> TestRunner
+
+TestRunner --> TestRunningCallback
+
+TestRunner *--> DeviceManager
+
+AppiumCrossRunner --|> AppiumRunner
+```
+
 ## Basics
 ### RPC communication:
 
