@@ -80,10 +80,10 @@ gradlew :agent:bootJar
    - app.registry.id
    - app.registry.secret
    - app.registry.name
-   - app.registry.agent-type (An int value to indicate the type of test devices for Testing)
-     -  Value 1 represents WINDOWS PC + n * ANDROID devices -> For Android test agent.
-     -  Value 2 represents WINDOWS PC + 1 * ANDROID device, support running Appium Test case on Windows  -> For Windows-Android cross-platform agent.
-     -  Value 3 represents WINDOWS/MAC PC + n * iOS devices -> For iOS test agent.
+   - app.device.monitor (Indicate the type of test devices for Testing)
+     - windows.enabled: Default value is false.
+     - android.enabled: Default value is true
+     - ios.enabled: Default value is false.
    - management.metrics.export.prometheus.pushgateway.enabled (Optional; If true, will send metrics to our stability monitor. When an exception happens, we will receive emails.)
 
 
