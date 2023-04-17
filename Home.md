@@ -27,18 +27,39 @@ Test runner relation design:
 
 ```mermaid
 classDiagram
+direction RL
+class TestRunner {
+    <<Abstract>> 
+}
+
+class TestRunEngine {
+    <<interface>>
+    TestReport run(TestTask, TestRunDevice)
+}
+class TestRunLifecycle {
+    <<interface>>
+    setup(TestTask, TestRunDevice)
+    execute(TestRun) throws Exception
+    analyze(TestRun)
+    teardown(TestRun)
+    report(TestRun, TestResult)
+    help(TestRun testRun, TestResult)
+}
+
 interface TestRunningCallback
+TestRunner --> TestRunningCallback
+
+TestRunner *--> DeviceManager
+
+
+TestRunner --|> TestRunEngine
+TestRunner --|> TestRunLifecycle
 
 AppiumRunner --|> TestRunner
 EspressoRunner --|> TestRunner
 AdbMonkeyRunner --|> TestRunner
 T2CRunner --|> AppiumRunner
 SmartRunner --|> TestRunner
-
-TestRunner --> TestRunningCallback
-
-TestRunner *--> DeviceManager
-
 AppiumCrossRunner --|> AppiumRunner
 ```
 
