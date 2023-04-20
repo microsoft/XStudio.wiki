@@ -44,7 +44,7 @@ To learn how to build the code and run tests, follow the instructions in the [RE
 | Appium | APPIUM_BINARY_PATH | C:\Users\demo\AppData\Roaming\npm\node_modules\appium\build\lib\main.js |
 | FFmpeg | Path| C:\Program Files\ffmpeg-4.4.1-essentials_build\bin |
 
-## Build the font-end project
+## Build the front-end project
 
 Go to react folder, & run:
 
@@ -53,8 +53,6 @@ cd react
 npm ci
 npm run pub
 ```
-
-> If you encounter the error: `Error: error:0308010C:digital envelope routines::unsupported`, set the System Variable `NODE_OPTIONS` as `--openssl-legacy-provider` and then restart the terminal.
 
 You may refer to the [README](https://github.com/microsoft/HydraLab/blob/main/react/README.md) to learn more about the WebUI project.
 
