@@ -1,6 +1,8 @@
 ## Hydra Lab 
 
 ## Gradle Plugin
+- 1.1.10:
+  - Add optional param "skipInstall" as the flag for whether app installation can be skipped;
 - 1.1.7:
   - Add optional param "enableFailingTask" as flag to enable/disable failing the task by throwing exception when there exists failed test cases (other than the failure from gradle task itself);
 - 1.1.5
