@@ -1,4 +1,6 @@
-## 1. Download the `application.yml` following the [Guideline: Download the agent configuration](https://github.com/microsoft/HydraLab/wiki/Test-agent-setup#download-the-agent-configuration).
+## 1. Download the `application.yml` 
+
+Download the `application.yml` following the [Guideline: Download the agent configuration](https://github.com/microsoft/HydraLab/wiki/Test-agent-setup#download-the-agent-configuration).
 
 ## 2. Cross-platform agent (Windows + Android)
 
