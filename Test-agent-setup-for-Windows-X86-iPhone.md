@@ -3,12 +3,8 @@
 2. Install tidevice: pip3 install -U "tidevice[openssl]"
 3. We also provide a script named as **installer-iOS.ps1** for iOS-Windows agent. [installer.zip](https://github.com/microsoft/HydraLab/releases/latest/download/Hydra_Agent_Installer_Windows.zip)
 
-
-
 # Setup Hydra Lab Agent on Windows(X86/X64)
-1. Register an agent in **Hydra Lab Center** WebSite. (Please contact hydra_lab_support@microsoft.com if you are Microsoft FTE and want to use the MS internal network)
-
-![image](https://user-images.githubusercontent.com/26757995/174573510-205ba43a-bacd-4f33-91bb-db8019c90eb8.png)
+1. Download the `application.yml` following the [Guideline: Download the agent configuration](https://github.com/microsoft/HydraLab/wiki/Test-agent-setup#download-the-agent-configuration).
 
 2. Create a new **folder** in you PC.
 3. Download the latest [agent.jar](https://github.com/microsoft/HydraLab/releases/latest/download/agent.jar) or build the agent project as **agent.jar**. Then, copy the file to the **folder**. To build the agent, run the following command in the project root dir:
@@ -53,14 +49,3 @@ gradlew :agent:bootJar
 5. If it starts successfully, the agent will show up in HydraLab center portal. BTW, only the agent connected with devices will be displayed on the page.
 
 ![image](https://user-images.githubusercontent.com/26757995/174573180-272422c9-1323-451e-96c0-5a3136daf0ce.png)
-
-### 2. Cross-platform agent (Windows + Android)
-
-#### PS. The WinAppDriver can't work normally if started by Windows Service.[Issue link](https://github.com/microsoft/WinAppDriver/issues/1772)
-1. Update **restartAgent.bat**: comment line18,31 and uncomment line 20,29.
-
-![image](https://user-images.githubusercontent.com/26757995/212009038-caa75de8-7465-49e6-a1d6-7e8ac28bcf90.png)
-
-2. Start agent directly: open cmd/powershell (admin); cd to the install folder; execute **restartAgent.bat** script
-
-If you want to keep your Windows test agent awake without locking itself over time, so as to run UI tests for Windows apps, consider leveraging the [PowerToy toolset - awake feature](https://github.com/microsoft/PowerToys/releases) | [Awake Utility](https://learn.microsoft.com/en-us/windows/powertoys/awake) to keep the Windows device active.
