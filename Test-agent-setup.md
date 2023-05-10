@@ -31,3 +31,29 @@ You need to download the `application.yml` which contains your **agent identity 
 ## Common Dependencies
 
 - JDK (11 and above).
+
+## Test Device Onboarding
+
+### Android Phone
+
+To ensure your Android Test Phone can be stably connected to the agent/center service, please follow the below 2 steps as onboarding guides:
+1. [Turn on the Android Debug mode](https://developer.android.com/studio/debug/dev-options#enable) on your phone and connect the phone to the PC with cable or [ADB wireless mode](https://developer.android.com/studio/command-line/adb#connect-to-a-device-over-wi-fi) ([Another guideline for wireless setup](https://medium.com/android-news/wireless-debugging-through-adb-in-android-using-wifi-965f7edd163a)).
+2. [Set the phone lock mode as 'None'](https://blog.esper.io/how-to-disable-the-lock-screen-on-android/) in the Phone lock screen setting page: Settings > Security > Screen Lock, and if prompted, enter your current lock screen code > None > Delete.
+
+After a successful test run, you will find that a new app is installed on the phone called "HydraLab Client", which chiefly helps record test run videos on the phone. For some phones with customized rom (e.g.: Xiaomi), you may need to manually allow the HydarLab Client app display over other apps:
+
+![image](https://user-images.githubusercontent.com/30514480/215718578-cd62d10a-09fb-49bc-b704-375f61580867.png)
+
+You can also add the app to the battery save mode whitelist to secure the recording service running consistently. We have pragmatically enabled it with [this relevant code](https://github.com/microsoft/HydraLab/blob/aa540c527838028cdc333436abf341f3ae87e4d5/android_client/app/src/main/AndroidManifest.xml#L12) and [this](https://github.com/microsoft/HydraLab/blob/aa540c527838028cdc333436abf341f3ae87e4d5/android_client/app/src/main/java/com/microsoft/hydralab/android/client/MainActivity.java#L198), but on some phones with customized rom you may need to configure it manually in the Setting, e.g.: Settings > Battery > Battery Optimization.
+
+### iPhone
+
+After connecting the iPhone and PC with a USB wire, you need to [Choose "trust the computer"](https://support.apple.com/en-us/HT202778#:~:text=Change%20your%20settings%20for%20trusted%20computers&text=Go%20to%20Settings%20%3E%20General%20%3E%20Transfer,whether%20you%20trust%20that%20computer.) on the phone. And then you need to install the [WebDriverAgent(WDA)](https://github.com/facebookarchive/WebDriverAgent) on the phone, which is the same one used in [Appium iOS testing](https://github.com/appium/ruby_lib/blob/2adbb0e03e55f57f0c4001d1577d1577dfd63ae2/docs/ios_xcuitest.md#xcuitest). We offer internal support for this integration within Microsoft. Please contact Nathan or Millard to get the internal integration wiki.
+
+## Performance Testing
+
+### For battery testing on Windows, the following 2 prerequisites are required
+
+1. Requires a Windows device with a battery, such as a laptop.
+2. Need to disable UAC popup manually since the elevated privileges is required which would blocking the performance testing.  
+![image](https://user-images.githubusercontent.com/10386842/223952789-054687a9-4432-4547-acf2-7f77dad67bf8.png)
