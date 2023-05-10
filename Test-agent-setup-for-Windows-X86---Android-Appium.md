@@ -1,14 +1,3 @@
-
-# Android Espresso Agent
-
-You can try the **installer-Android.ps1** script to set up a new Windows agent for Android if the PC is brand new or its environment is clean enough. 
-[Hydra_Agent_Installer_Windows.zip](https://github.com/microsoft/HydraLab/releases/latest/download/Hydra_Agent_Installer_Windows.zip). We are leveraging the [winsw](https://github.com/winsw/winsw) to wrap and manage the Spring Boot agent Jar application as a Windows service.
-
-# For iOS-Windows agent, the following 2 tools need to be installed
-1. Install iTunes on Microsoft store (The iOS devices need to connected to iTunes and set as a trusted device). 
-2. Install tidevice: pip3 install -U "tidevice[openssl]"
-3. We also provide a script named as **installer-iOS.ps1** for iOS-Windows agent. [installer.zip](https://github.com/microsoft/HydraLab/releases/latest/download/Hydra_Agent_Installer_Windows.zip)
-
 # Setup Hydra Lab Agent on Windows(X86/X64)
 1. Register an agent in **Hydra Lab Center** WebSite. (Please contact hydra_lab_support@microsoft.com if you are Microsoft FTE and want to use the MS internal network)
 
