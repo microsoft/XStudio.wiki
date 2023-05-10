@@ -11,7 +11,7 @@ Depending on your auto-testing demands and device status, there are several type
 | Windows(X86/X64) | Android Espresso | [Link](./One-Line-Installer-Setup-for-Android-Agent-on-Windows) |
 | Windows(X86/X64) | Appium Android | [Link](./Test-agent-setup-on-Windows-X86) |
 | Windows(X86/X64) | Appium Cross Device E2E Test | [Link](./Test-agent-setup-on-Windows) |
-| Windows(X86/X64) | Appium iOS | [Link](./Test-agent-setup-on-Windows-X86) |
+| Windows(X86/X64) | Appium iOS | [Link](./Test-agent-setup-for-Windows-X86-iPhone) |
 | MacOS | Appium iOS | [Link](./Test-agent-setup-on-MacOS) |
 | Linux | Android Espresso | [Link]() |
 | Linux | Appium | WIP |
