@@ -15,11 +15,6 @@ You can try the **installer-Android.ps1** script to set up a new Windows agent f
 3. We also provide a script named as **installer-iOS.ps1** for iOS-Windows agent. [installer.zip](https://github.com/microsoft/HydraLab/releases/latest/download/Hydra_Agent_Installer_Windows.zip)
 
 
-### iOS-Mac agent
-1. Install: You can run the installer.sh script in this zip [Hydra_Agent_Installer_Mac.zip](https://github.com/microsoft/HydraLab/releases/latest/download/Hydra_Agent_Installer_Mac.zip)
-to setup the environment.
-2. Restart: Install: You can run the restartAgent.sh script in zip of first step.
-
 ### You can also set up manually.
 
 
