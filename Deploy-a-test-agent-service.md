@@ -3,19 +3,8 @@
 **We are deprecating this wiki and revamp it in [Test-agent-setup](https://github.com/microsoft/HydraLab/wiki/Test-agent-setup)**
 
 ## Set Up Your PC Environment 
-### For Android Agent
 
-You can try the **installer-Android.ps1** script to set up a new Windows agent for Android if the PC is brand new or its environment is clean enough. 
-[Hydra_Agent_Installer_Windows.zip](https://github.com/microsoft/HydraLab/releases/latest/download/Hydra_Agent_Installer_Windows.zip). We are leveraging the [winsw](https://github.com/winsw/winsw) to wrap and manage the Spring Boot agent Jar application as a Windows service.
-
-
-### For iOS-Windows agent, the following 2 tools need to be installed
-1. Install iTunes on Microsoft store (The iOS devices need to connected to iTunes and set as a trusted device). 
-2. Install tidevice: pip3 install -U "tidevice[openssl]"
-3. We also provide a script named as **installer-iOS.ps1** for iOS-Windows agent. [installer.zip](https://github.com/microsoft/HydraLab/releases/latest/download/Hydra_Agent_Installer_Windows.zip)
-
-
-### You can also set up manually.
+### You can set it up manually.
 
 
 #### 1. Install dev kits:
