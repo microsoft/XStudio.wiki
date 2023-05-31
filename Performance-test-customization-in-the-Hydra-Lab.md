@@ -77,3 +77,7 @@ testSpec:
 ### Performance raw result files
 The raw result files can be download via the artificats of the ADO pipeline
 ![image](https://user-images.githubusercontent.com/30514480/231381519-67e7a565-36b7-4ad6-aaa8-106f925d0400.png)
+
+# FAQ
+### Q: How to resolve error "Out-File: Could not find a part of the path 'xxx'" with no performance results files generated?
+A: This error occurs when the length of the perforamce file path exceeds MAX_PATH, which is defined as 260 characters in Windows API. To resolve this, please follow the [Maximum Path Length Limitation](https://learn.microsoft.com/en-us/windows/win32/fileio/maximum-file-path-limitation?tabs=registry) to **enable the long paths** in Windows
