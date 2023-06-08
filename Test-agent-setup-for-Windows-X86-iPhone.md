@@ -1,7 +1,7 @@
 # For iOS-Windows agent, the following 2 tools need to be installed
 1. Install iTunes on Microsoft store (The iOS devices need to connected to iTunes and set as a trusted device). 
 2. Install tidevice: pip3 install -U "tidevice[openssl]"
-3. We also provide a script named as **installer-iOS.ps1** for iOS-Windows agent. [installer.zip](https://github.com/microsoft/HydraLab/releases/latest/download/Hydra_Agent_Installer_Windows.zip)
+3. We also provide a script named as **installer-iOS.ps1** for iOS-Windows agent. [installer.zip](https://github.com/microsoft/HydraLab/releases/latest/download/HydraLab_Agent_Installer_Windows.zip)
 
 # Setup Hydra Lab Agent on Windows(X86/X64)
 1. Download the `application.yml` following the [Guideline: Download the agent configuration](https://github.com/microsoft/HydraLab/wiki/Test-agent-setup#download-the-agent-configuration).
