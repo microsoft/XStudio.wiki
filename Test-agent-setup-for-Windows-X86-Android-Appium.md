@@ -10,7 +10,7 @@ Download the `application.yml` following the [Guideline: Download the agent conf
 ```bash
 gradlew :agent:bootJar
 ```
-4. Unzip [Hydra_Agent_Installer_Windows.zip](https://github.com/microsoft/HydraLab/releases/latest/download/Hydra_Agent_Installer_Windows.zip) to the **folder**, the folder shows like this picture.
+4. Unzip [HydraLab_Agent_Installer_Windows.zip](https://github.com/microsoft/HydraLab/releases/latest/download/HydraLab_Agent_Installer_Windows.zip) to the **folder**, the folder shows like this picture.
 
 ![image](https://user-images.githubusercontent.com/26757995/212006511-73307f3d-deb4-4bab-8c34-314b378ae9b8.png)
 
