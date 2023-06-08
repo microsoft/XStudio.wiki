@@ -6,7 +6,7 @@ User manual:
   * [Deploy Agent Docker Container](./Deploy-Agent-Docker-Container)
   * [Test agent setup](./Test-agent-setup)
   * [One-Line-Installer Agent Setup](./One-Line-Installer-Setup-for-Android-Agent-on-Windows)
-  * [Deploy a test agent service](./Deploy-a-test-agent-service)
+  * [DEPRECATED][Deploy a test agent service](./Deploy-a-test-agent-service)
   * [Trigger a test task run in the Hydra Lab test service](./Trigger-a-test-task-run-in-the-Hydra-Lab-test-service)
   * [Create an Appium UI Test Automation Project](./Create-an-Appium-UI-Test-Automation-Project)
   * [Create test build and run XCTest](./Create-test-build-and-run-XCTest)
