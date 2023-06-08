@@ -2,7 +2,7 @@ Download the `application.yml` following the [Guideline: Download the agent conf
 
 # Setup Hydra Lab Agent on Windows(X86/X64)
 
-Please refer to [One Line Installer Setup for Android Agent on Windows](./One-Line-Installer-Setup-for-Android-Agent-on-Windows)
+Please refer to [One Line Installer Setup for Android Agent on Windows](./One-Line-Installer-Setup-for-Android-Agent-on-Windows) to conduct all the step for Android agent setup.
 
 # Cross-platform agent (Windows + Android)
 
