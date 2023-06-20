@@ -23,6 +23,22 @@ In short, any dev team can leverage this and quickly (within 1 week) set up a te
 
 ![Tech Architecture](https://github.com/microsoft/HydraLab/blob/main/docs/images/technical_architecture.png)
 
+### C4 modeling
+
+**Context diagram:**
+
+![c4_modeling_context](https://github.com/microsoft/HydraLab/blob/main/docs/images/UML/c4_modeling_context.png?raw=true)
+
+**Containers and Components diagrams:**
+
+**Hydra Lab Center service container:**  
+![c4_modeling_container_component_center](https://github.com/microsoft/HydraLab/blob/main/docs/images/UML/c4_modeling_container_component_center.png?raw=true)
+
+**Hydra Lab Agent service container:**  
+![c4_modeling_container_component_agent](https://github.com/microsoft/HydraLab/blob/main/docs/images/UML/c4_modeling_container_component_agent.png?raw=true)
+
+Code diagrams:
+
 Test runner relation design:
 
 ```mermaid
