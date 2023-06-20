@@ -23,7 +23,7 @@ In short, any dev team can leverage this and quickly (within 1 week) set up a te
 
 ![Tech Architecture](https://github.com/microsoft/HydraLab/blob/main/docs/images/technical_architecture.png)
 
-### C4 modeling
+### C4 modeling Architecture
 
 **Context diagram:**
 
