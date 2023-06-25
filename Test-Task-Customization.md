@@ -16,7 +16,7 @@ Only work when the **File Type** is **Common file**. Copy or unzip the attachmen
 
 
 ### Load Dir
-Only work when the **File Type** is **Common file** and can't be empty. The format should be like **firstLevelFolder/secondLevelFolder**, and the **firstLevelFolder **will be generate under **AgentInstallFolder**. 
+Only work when the **File Type** is **Common file** and can't be empty. The format should be like **firstLevelFolder/secondLevelFolder**, and the **firstLevelFolder** will be generate under **AgentInstallFolder**. 
 
 ![image](https://user-images.githubusercontent.com/26757995/217733150-d3319681-4b36-4df7-98f6-520f947fb44a.png)
 
