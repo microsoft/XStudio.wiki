@@ -1,6 +1,8 @@
 ## Hydra Lab 
 
 ## Gradle Plugin
+- 1.1.11:
+  - Add optional params "enableNetworkTest", "networkTestRule" for network test, "notifyUrl" as for notification service;
 - 1.1.10:
   - Add optional param "skipInstall" as the flag for whether app installation can be skipped;
 - 1.1.7:
