@@ -49,6 +49,21 @@ Or simply run with the env parameter -e:
 docker run -e STORAGE_TYPE=AZURE -e BLOB_CONNECTION_STR=${YOUR_BLOB_CONNECTION_STR} -p 9886:9886 --name=hydra-lab ghcr.io/microsoft/hydra-lab-uber:latest
 ```
 
+**To run a test with Uber image and any third-party storage service, additional steps are required:**
+- Download [record_release.apk](https://github.com/microsoft/HydraLab/tree/main/common/src/main/resources/record_release.apk) and [record_androidTest.apk](https://github.com/microsoft/HydraLab/tree/main/common/src/main/resources/record_androidTest.apk) from GitHub.
+- On the front-end page, go to `Runner` tab and click `Upload`.
+- Select the downloaded app `record_release.apk` for `APK/IPA FILE` and test app `record_androidTest.apk` for `TEST APK/JAR/JSON FILE`.
+- Click `Upload` and wait for it to finish.
+- Follow the steps of 1. to run the test.
+
+Notice: 
+- The package record shown on the page is preloaded for LOCAL storage only. If you try to run it with a different storage type, you will get an error.
+- You need to upload the package again if you want to use your own storage service instead of LOCAL storage.
+- You can never use more than one storage type in the official service. The above specific situation only occurs in Uber image where the context and database are set up with LOCAL storage as the default option for new users.
+
+![Package upload steps](https://github.com/microsoft/HydraLab/blob/main/docs/images/package-upload-steps.png?raw=true)
+
+
 ## See also
 For connection from Agent to Center:
 - If you are using Agent docker, see: [Agent docker startup](https://github.com/microsoft/HydraLab/wiki/Deploy-Agent-Docker-Container)
