@@ -20,7 +20,7 @@ docker run -p "$(YOUR_PORT)":9886 [--env-file "${PATH_TO_YOUR_ENV_FILE}"] ghcr.i
 Notice: 
 - When Center docker image is using local storage (i.e. env variable STORAGE_TYPE=LOCAL), the env variable LOCAL_STORAGE_ENDPOINT in [application.yml](https://github.com/microsoft/HydraLab/blob/main/center/src/main/resources/application.yml) needs to be changed according to the value of "$(YOUR_PORT)".
 
-### Use third-party storage service
+### Use Azure Blob Storage Service
 
 Hydra Lab currently supports [Azure Blob Storage](https://azure.microsoft.com/en-us/products/storage/blobs/) as cloud file storage solution to persist various file types such as log files, video, app package, etc.
 Any contribution to integrating other third-party storage services is welcome. (Here's the UML class diagram for this module as a reference: [storage service structure](https://github.com/microsoft/HydraLab/blob/main/docs/images/UML/storage_system_design.png).)
