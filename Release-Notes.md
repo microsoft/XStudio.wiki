@@ -1,6 +1,8 @@
 ## Hydra Lab 
 
 ## Gradle Plugin
+- 1.1.14:
+  - Add optional param "enableTestOrchestrator";
 - 1.1.11:
   - Add optional params "enableNetworkTest", "networkTestRule" for network test, "notifyUrl" as for notification service;
 - 1.1.10:
