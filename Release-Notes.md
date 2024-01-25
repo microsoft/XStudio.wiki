@@ -1,6 +1,10 @@
 ## Hydra Lab 
 
 ## Gradle Plugin
+- 1.1.15:
+  - Added a new running type "APK_SCANNER";
+  - Added a required param inspectionStrategies for running type "APK_SCANNER" in the yaml config file (see more in template [testSpec.yml](https://github.com/microsoft/HydraLab/tree/main/gradle_plugin/template/testSpec.yml));
+  - Added a required param inspectionStrategiesStr for running type "APK_SCANNER" as command/gradle.properties input (see more in template [gradle.properties](https://github.com/microsoft/HydraLab/tree/main/gradle_plugin/template/gradle.properties));
 - 1.1.14:
   - Add optional param "enableTestOrchestrator";
 - 1.1.11:
