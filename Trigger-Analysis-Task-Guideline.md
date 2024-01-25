@@ -5,7 +5,9 @@
 Introduce...
 
 ### Scan by Gradle Plugin
-1. Gradle plugin version > 1.1.15
+1. **Gradle plugin version > 1.1.15**
+2. Ref: [Trigger task by Gradle plugin](https://github.com/microsoft/HydraLab/wiki/Trigger-a-test-task-run-in-the-Hydra-Lab-test-service)
+3. Config **_analysisConfigs_**
 
 ### Scan by REST API
 1. Request url：https://{hostname}/api/test/task/run
