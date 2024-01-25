@@ -3,6 +3,7 @@
 
 ## APK Scanner
 Introduce...
+![image](https://github.com/microsoft/HydraLab/assets/26757995/cebcd990-31db-421e-a127-10db73ef9461)
 
 ### Scan by Gradle Plugin
 1. **Gradle plugin version > 1.1.15**
