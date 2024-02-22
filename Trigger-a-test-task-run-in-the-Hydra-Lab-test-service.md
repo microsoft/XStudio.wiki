@@ -4,6 +4,10 @@
 1. Apply the Gradle plugin to your project.
 - see [Gradle plugin README](https://github.com/microsoft/HydraLab/blob/main/gradle_plugin/README.md) for usage detail of Gradle plugin.
 - see [Release Notes](https://github.com/microsoft/HydraLab/wiki/Release-Notes) for brief release notes and version numbers of the latest versions.
+- **Known issue**: Gradle plugin leverages GSON for serialization/deserialization between JSON and Java objects. For Gradle with JVM >= 17, there may be some issue like the following on some Java built-in modules:
+  > Caused by: com.google.gson.JsonIOException: Failed making field 'java.io.File#path' accessible; either change its visibility or write a custom TypeAdapter for its declaring type.
+  - Workaround: run Gradle plugin command with the following param: "-Dorg.gradle.jvmargs=--add-opens=java.base/java.io=ALL-UNNAMED", substitute the module name to the one you may encounter with.
+ 
 2. Run Gradle task **_requestHydraLabTest_** implemented in the Gradle plugin for running test.
    ```
     - task: Gradle@2
