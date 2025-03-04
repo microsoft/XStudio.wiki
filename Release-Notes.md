@@ -1,6 +1,11 @@
 ## Hydra Lab 
 
 ## Gradle Plugin
+- 1.1.16:
+  - Support block device and unblock device:
+    - Added optional param "blockDevice";
+    - Added optional param "unblockDevice";
+    - Added optional param "unblockDeviceSecretKey";
 - 1.1.15:
   - Added a new running type "APK_SCANNER";
   - Added a required param analysisConfigs for running type "APK_SCANNER" in the yaml config file (see more in template [testSpec.yml](https://github.com/microsoft/HydraLab/tree/main/gradle_plugin/template/testSpec.yml));
