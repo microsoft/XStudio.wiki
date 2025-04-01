@@ -1,6 +1,8 @@
 ## Hydra Lab 
 
 ## Gradle Plugin
+- 1.1.19:
+  - Added a new optional param "disableGifEncoder";
 - 1.1.16:
   - Support block device and unblock device:
     - Added optional param "blockDevice";
