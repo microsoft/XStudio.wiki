@@ -1,4 +1,4 @@
-> If you are a Microsoft FTE and want to onboard to the internal Hydra Lab testing service, please visit [our SharePoint site](https://microsoftapc.sharepoint.com/teams/MMXDocument/SitePages/Hydra-Lab-test-automation-service-onboarding-guideline.aspx) to learn more about the internal Hydra Lab service instance.
+> If you are a Microsoft FTE and want to onboard to the internal Hydra Lab testing service, please reach out to us with issue or send the crew team a message.
 
 If you don't know what is a test agent, visit [Glossary](./Glossary) to learn common concepts in the Hydra Lab project.
 
